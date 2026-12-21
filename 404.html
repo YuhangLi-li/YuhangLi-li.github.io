@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lost in space | Yuhang Li</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/png" href="/img/icon.png">
+    <style>
+        :root { color-scheme: light dark; }
+        body { margin: 0; min-height: 100vh; display: grid; place-items: center; text-align: center;
+               font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+               background: #f6f5f9; color: #17151f; }
+        img { width: min(56vw, 260px); height: auto; animation: drift 6s ease-in-out infinite; }
+        h1 { margin: 18px 0 6px; font-size: 28px; letter-spacing: -0.02em; }
+        p { margin: 0 0 22px; color: #555166; }
+        a { display: inline-block; padding: 9px 18px; border-radius: 12px; background: #5a48d4; color: #fff; text-decoration: none; font-weight: 600; }
+        @keyframes drift { 50% { transform: translateY(-10px) rotate(-2deg); } }
+        @media (prefers-color-scheme: dark) {
+            body { background: #0a0a13; color: #ecebf6; }
+            img { filter: invert(1); }
+            p { color: #aba8c0; }
+            a { background: #ad9fff; color: #120f2b; }
+        }
+    </style>
+</head>
+<body>
+<main>
+    <img src="/img/astronaut.png" alt="" width="870" height="880">
+    <h1>404 · Lost in space</h1>
+    <p>This page drifted away. 页面走丢了。</p>
+    <a href="/">Back to homepage · 返回主页</a>
+</main>
+</body>
+</html>

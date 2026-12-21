@@ -1,913 +1,935 @@
 <!DOCTYPE html>
-<html>
-<head lang="en">
-    <meta charset="UTF-8">
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Yuhang Li (李宇航) | Homepage</title>
+    <meta name="description" content="Yuhang Li (李宇航), Lecturer at the College of Arts Technology and Management, Shanghai Theatre Academy. Research on image and video enhancement and harmonization, 3D vision, and dynamic 3D for virtual production.">
+    <meta name="author" content="Yuhang Li">
+    <meta name="theme-color" content="#f6f5f9" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0a0a13" media="(prefers-color-scheme: dark)">
+    <link rel="canonical" href="https://yuhang-li.com/">
+    <link rel="alternate" hreflang="en" href="https://yuhang-li.com/">
+    <link rel="alternate" hreflang="zh-CN" href="https://yuhang-li.com/?lang=zh">
+    <link rel="alternate" hreflang="x-default" href="https://yuhang-li.com/">
 
-    <!--Page Title-->
-    <title>Yuhang Li - Homepage</title>
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Yuhang Li (李宇航)">
+    <meta property="og:description" content="Lecturer at Shanghai Theatre Academy. Image and video enhancement and harmonization, 3D vision, and dynamic 3D for virtual production.">
+    <meta property="og:url" content="https://yuhang-li.com/">
+    <meta property="og:image" content="https://yuhang-li.com/img/og.jpg">
+    <meta name="twitter:card" content="summary_large_image">
 
-    <!--Meta Keywords and Description-->
-    <meta name="keywords" content="">
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"/>
-
-    <!--Favicon-->
-    <link rel="shortcut icon" href="images/icon.png" title="Favicon"/>
-
-    <!-- Main CSS Files -->
+    <link rel="icon" type="image/png" href="img/icon.png">
+    <link rel="apple-touch-icon" href="img/icon.png">
+    <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="img/astronaut.png" as="image">
     <link rel="stylesheet" href="css/style.css">
 
-    <!-- Namari Color CSS -->
-    <link rel="stylesheet" href="css/namari-color.css">
+    <!-- apply saved colour theme and language before first paint -->
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.className += ' js';
+            try {
+                var t = localStorage.getItem('theme');
+                if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+                d.setAttribute('data-theme', t);
+            } catch (e) {}
+            var l = 'en';
+            try {
+                var q = new URLSearchParams(location.search).get('lang');
+                l = (q === 'zh' || q === 'en') ? q : (localStorage.getItem('lang') || 'en');
+            } catch (e) {}
+            d.setAttribute('data-lang', l);
+            d.setAttribute('lang', l === 'zh' ? 'zh-CN' : 'en');
+        })();
+    </script>
 
-    <!--Icon Fonts - Font Awesome Icons-->
-    <link rel="stylesheet" href="css/font-awesome.min.css">
-
-    <!-- Animate CSS-->
-    <link href="css/animate.css" rel="stylesheet" type="text/css">
-
-    <!--Google Webfonts-->
-    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700,800' rel='stylesheet' type='text/css'>
-
-    <style>
-    .highlight-tag {
-        color: #8B0000;
-     font-weight: 700;
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Yuhang Li",
+        "alternateName": "李宇航",
+        "url": "https://yuhang-li.com/",
+        "image": "https://yuhang-li.com/img/avatar.jpg",
+        "email": "mailto:liyuhang@sta.edu.cn",
+        "jobTitle": "Lecturer",
+        "worksFor": {
+            "@type": "CollegeOrUniversity",
+            "name": "Shanghai Theatre Academy",
+            "department": { "@type": "Organization", "name": "College of Arts Technology and Management" }
+        },
+        "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "Shanghai University" },
+            { "@type": "CollegeOrUniversity", "name": "Zhengzhou University" }
+        ],
+        "knowsAbout": ["Image Enhancement", "Video Harmonization", "3D Vision", "Point Cloud Understanding", "Gaussian Splatting", "Virtual Production", "Digital Media Art"],
+        "sameAs": [
+            "https://scholar.google.com/citations?user=zb8bH8gAAAAJ",
+            "https://github.com/YuhangLi-li"
+        ]
     }
-    </style>
-
+    </script>
 </head>
+
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<!-- Preloader -->
-<div id="preloader">
-    <div id="status" class="la-ball-triangle-path">
-        <div></div>
-        <div></div>
-        <div></div>
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+        <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 6.5 9 6.5 9-6.5"/></g></symbol>
+        <symbol id="i-scholar" viewBox="0 0 24 24"><path fill="currentColor" d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></symbol>
+        <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.6 6.6 0 0 0 10.7 10.7z"/></symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></g></symbol>
+        <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M15.5 8.5v-3a2 2 0 0 0-2-2h-8a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3"/></g></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+        <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+        <symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+        <symbol id="i-rocket" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8c3 2.2 4.6 5.5 4.6 9.4v3.3H7.4v-3.3c0-3.9 1.6-7.2 4.6-9.4z"/><circle cx="12" cy="9.6" r="1.7"/><path d="M7.4 12.6 5 15v3.2l2.4-1.6M16.6 12.6 19 15v3.2l-2.4-1.6M10.2 18.2 12 21.2l1.8-3"/></g></symbol>
+        <!-- research icons -->
+        <symbol id="i-enhance" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 12V8a4 4 0 0 1 0 8z" fill="currentColor"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></symbol>
+        <symbol id="i-harmony" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="3" y="3" width="12" height="12" rx="2.5"/><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M9 9h6v6H9z" fill="currentColor" fill-opacity=".25"/></g></symbol>
+        <symbol id="i-cloud" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 2.8 20.2 7.4v9.2L12 21.2 3.8 16.6V7.4z"/><path d="M3.8 7.4 12 12l8.2-4.6M12 12v9.2" stroke-dasharray="1.6 2.2"/></g><g fill="currentColor"><circle cx="12" cy="2.8" r="1.3"/><circle cx="20.2" cy="7.4" r="1.3"/><circle cx="3.8" cy="7.4" r="1.3"/><circle cx="20.2" cy="16.6" r="1.3"/><circle cx="3.8" cy="16.6" r="1.3"/><circle cx="12" cy="21.2" r="1.3"/><circle cx="12" cy="12" r="1.3"/></g></symbol>
+        <symbol id="i-camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="8" width="13" height="10" rx="2"/><path d="m15.5 11.5 6-3v9l-6-3"/><circle cx="6" cy="5" r="2.2"/><circle cx="11.5" cy="5" r="2.2"/></g></symbol>
+    </defs>
+</svg>
+
+<!-- ================= Top navigation ================= -->
+<header class="site-nav" id="site-nav">
+    <div class="nav-inner">
+        <a class="brand" href="#top" aria-label="Back to top">
+            <img src="img/icon.png" alt="" width="30" height="30">
+            <span class="l-en">Yuhang Li</span><span class="l-zh" lang="zh-CN">李宇航</span>
+        </a>
+        <nav class="nav-links" id="nav-links" aria-label="Sections">
+            <ul>
+                <li><a href="#about"><span class="l-en">About</span><span class="l-zh">简介</span></a></li>
+                <li><a href="#news"><span class="l-en">News</span><span class="l-zh">动态</span></a></li>
+                <li><a href="#publications"><span class="l-en">Publications</span><span class="l-zh">论文</span></a></li>
+                <li><a href="#experience"><span class="l-en">Experience</span><span class="l-zh">经历</span></a></li>
+                <li><a href="#projects"><span class="l-en">Projects</span><span class="l-zh">项目</span></a></li>
+                <li><a href="#honors"><span class="l-en">Honors</span><span class="l-zh">荣誉</span></a></li>
+                <li><a href="#service"><span class="l-en">Service</span><span class="l-zh">学术服务</span></a></li>
+            </ul>
+        </nav>
+        <div class="nav-tools">
+            <div class="lang-switch" role="group" aria-label="Language / 语言">
+                <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+                <button type="button" data-set-lang="zh" aria-pressed="false" lang="zh-CN">中文</button>
+            </div>
+            <button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+                <svg class="ic-moon"><use href="#i-moon"/></svg>
+                <svg class="ic-sun"><use href="#i-sun"/></svg>
+            </button>
+            <button class="icon-btn menu-toggle" type="button" aria-label="Menu" aria-controls="nav-links" aria-expanded="false">
+                <svg class="ic-menu"><use href="#i-menu"/></svg>
+                <svg class="ic-close"><use href="#i-close"/></svg>
+            </button>
+        </div>
     </div>
-</div>
-<!--End of Preloader-->
+</header>
 
-<div class="page-border" data-wow-duration="0.7s" data-wow-delay="0.2s">
-    <div class="top-border wow fadeInDown animated" style="visibility: visible; animation-name: fadeInDown;"></div>
-    <div class="right-border wow fadeInRight animated" style="visibility: visible; animation-name: fadeInRight;"></div>
-    <div class="bottom-border wow fadeInUp animated" style="visibility: visible; animation-name: fadeInUp;"></div>
-    <div class="left-border wow fadeInLeft animated" style="visibility: visible; animation-name: fadeInLeft;"></div>
-</div>
-
-<div id="wrapper">
-
-    <header id="banner" class="scrollto clearfix" data-enllax-ratio=".5">
-        <div id="header" class="nav-collapse">
-            <div class="row clearfix">
-                <div class="col-1">
-
-                    <!--Logo-->
-                    <div id="logo">
-
-                        <!--Logo that is shown on the banner-->
-                        <img src="images/logo.png" id="banner-logo" alt="Landing Page"/>
-                        <!--End of Banner Logo-->
-
-                        <!--The Logo that is shown on the sticky Navigation Bar-->
-                        <img src="images/logo.png" id="navigation-logo" alt="Landing Page"/>
-                        <!--End of Navigation Logo-->
-
-                    </div>
-                    <!--End of Logo-->
-
-                    <aside>
-
-                        <!--Social Icons in Header-->
-                        <ul class="social-icons">
-                            <li>
-                                <a target="_blank" title="Google" href="https://scholar.google.com/citations?hl=en&user=zb8bH8gAAAAJ">
-                                    <i class="fa fa-google fa-1x"></i><span>Google</span>
-                                </a>
-                            </li>
-                            <li>
-                                <a target="_blank" title="Github" href="https://github.com/YuhangLi-li">
-                                    <i class="fa fa-github fa-1x"></i><span>Github</span>
-                                </a>
-                            </li>
-                            <!-- <li>
-                                <a target="_blank" title="Twitter" href="http://www.twitter.com/username">
-                                    <i class="fa fa-twitter fa-1x"></i><span>Twitter</span>
-                                </a>
-                            </li>
-                            <li>
-                                <a target="_blank" title="Instagram" href="http://www.instagram.com/username">
-                                    <i class="fa fa-instagram fa-1x"></i><span>Instagram</span>
-                                </a>
-                            </li>
-                            <li>
-                                <a target="_blank" title="behance" href="http://www.behance.net">
-                                    <i class="fa fa-behance fa-1x"></i><span>Behance</span>
-                                </a>
-                            </li> -->
-                        </ul>
-                        <!--End of Social Icons in Header-->
-
-                    </aside>
-
-                    <!--Main Navigation-->
-                    <nav id="nav-main">
-                        <ul>
-                            <li>
-                                <a href="#banner">Home</a>
-                            </li>
-                            <li>
-                                <a href="#biography">Biography</a>
-                            </li>
-                            <li>
-                                <a href="#education">Education</a>
-                            </li>
-                            <li>
-                                <a href="#publications">Publications</a>
-                            </li>
-                            <li>
-                                <a href="#honors">Honors</a>
-                            </li>
-                            <li>
-                                <a href="#services">Services</a>
-                            </li>
-                            <li>
-                                <a href="#activities">Activities</a>
-                            </li>
-                        </ul>
-                    </nav>
-                    <!--End of Main Navigation-->
-
-                    <div id="nav-trigger"><span></span></div>
-                    <nav id="nav-mobile"></nav>
-
-                </div>
+<!-- ================= Hero ================= -->
+<section class="hero" id="top" aria-label="Introduction">
+    <canvas class="starfield" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+        <div class="hero-text">
+            <div class="avatar-wrap">
+                <img class="avatar" src="img/avatar.jpg" alt="Portrait of Yuhang Li" width="640" height="640" fetchpriority="high">
+                <span class="orbit" aria-hidden="true"><span class="satellite"></span></span>
             </div>
-        </div><!--End of Header-->
-
-        <!--Banner Content-->
-        <div id="banner-content" class="row clearfix">
-
-            <div class="col-38">
-                <div>
-                    <img width="400px" src="images/myphoto2.jpg">
-                </div>
-                <div class="section-heading">
-                    <h1>Yuhang Li</h1>
-                    <h1 style="margin-top: -30px;">李宇航</h1>
-                    <h2>Email: yuhangli@shu.edu.cn</h2>
-                </div>
-                <div>
-                    <h3 class="section-title">Recent News</h3>
-                </div>
-                <div id="news" style="height: 150px; overflow: auto;">
-                    <p>
-                        [02/2026] My paper accepted to CVPR 2026 and selected as highlight!
-                    </p>
-                    <p>
-                        [09/2024] My paper accepted to NeurIPS 2024!
-                    </p>
-                    <p>
-                        [07/2024] My paper accepted to ACM MM 2024!
-                    </p>
-                    <p>
-                        [07/2024] My paper accepted to ECCV 2024!
-                    </p>
-                    <p>
-                        [03/2024] My paper accepted to Neural Computing and Applications!
-                    </p>
-                    <p>
-                        [11/2023] I won the National Scholarship of China!
-                    </p>
-                    <p>
-                        [09/2023] I got the fund from China Scholarship Council to study as a visiting Ph.D. at NCCA!
-                    </p>
-                </div>
+            <p class="eyebrow"><span class="l-en">Hello, I'm</span><span class="l-zh">你好，我是</span></p>
+            <h1 class="hero-name">
+                <span class="l-en">Yuhang Li</span><span class="l-zh cjk-name" lang="zh-CN">李宇航</span>
+                <span class="hero-alt"><span class="l-en cjk-spaced" lang="zh-CN">李宇航</span><span class="l-zh">Yuhang Li</span></span>
+            </h1>
+            <p class="hero-role">
+                <span class="l-en">Lecturer, Digital Media Art<br>College of Arts Technology and Management<br><a href="https://www.sta.edu.cn/" target="_blank" rel="noopener">Shanghai Theatre Academy</a></span>
+                <span class="l-zh" lang="zh-CN">数字媒体艺术专业讲师<br><a href="https://www.sta.edu.cn/" target="_blank" rel="noopener">上海戏剧学院</a> 艺术科技与管理学院</span>
+            </p>
+            <p class="hero-lede">
+                <span class="l-en">I work where computer vision meets the moving image: enhancing and harmonizing images and video, understanding 3D scenes, and turning dynamic 3D capture into a creative space for virtual production.</span>
+                <span class="l-zh" lang="zh-CN">我的研究位于计算机视觉与影像艺术的交叉处：让图像与视频更清晰、更协调，理解三维场景，并把动态三维采集转化为虚拟制片中的创作空间。</span>
+            </p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#publications"><span class="l-en">Publications</span><span class="l-zh">查看论文</span></a>
+                <a class="icon-btn" href="mailto:liyuhang@sta.edu.cn" title="Email" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
+                <a class="icon-btn" href="https://scholar.google.com/citations?user=zb8bH8gAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><svg><use href="#i-scholar"/></svg></a>
+                <a class="icon-btn" href="https://github.com/YuhangLi-li" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg><use href="#i-github"/></svg></a>
             </div>
+            <button class="email-chip" type="button" data-copy="liyuhang@sta.edu.cn" title="Copy email address">
+                <span class="email-text">liyuhang@sta.edu.cn</span>
+                <svg class="ic-copy"><use href="#i-copy"/></svg><svg class="ic-check"><use href="#i-check"/></svg>
+            </button>
+        </div>
 
-        </div><!--End of Row-->
-    </header>
-
-    <!--Main Content Area-->
-    <main id="content">
-
-        <section id="biography" class="introduction scrollto">
-
-            <div class="row clearfix">
-
-                <div class="col-3">
-                    <div class="section-heading">
-                        <h3>Yuhang Li's</h3>
-                        <h2 class="section-title">Biography</h2>
-                    </div>
-
-                </div>
-
-                <div class="col-2-3">
-                    <div class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                        <p>
-                            I received the Ph.D. degree at the
-                            <a href="https://sfa.shu.edu.cn/" target="_blank">
-                                Shanghai Film Academy of Shanghai University
-                            </a>
-                            by Prof. Youdong Ding. During my Ph.D., I have visited the
-                            <a href="https://www.bournemouth.ac.uk/about/our-faculties/faculty-media-communication/national-centre-computer-animation" target="_blank">
-                                National Centre for Computer Animation (NCCA)
-                            </a>
-                            at 
-                            <a href="https://www.bournemouth.ac.uk/" target="_blank">
-                                Bournemouth University
-                            </a>
-                            as a visiting student advised by <a href="https://staffprofiles.bournemouth.ac.uk/display/xyang" target="_blank">Prof. Xiaosong Yang</a>. Prior to that, I received the Bachelor degree in the
-                            <a href="http://www.zzu.edu.cn/" target="_blank">
-                                College of Computer Science at Zhengzhou University
-                            </a>
-                            in 2019.
-                        </p>
-                    </div>
-                    <div class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                        <p>
-                            <strong>Research Interests:</strong>
-                            <br>
-                            Computer Vision, Artificial Intelligence
-                            <div style="margin-top: -15px;">
-                                <ul>
-                                    <li style="margin-left: 20px;">
-                                        <div>
-                                            <div>
-                                                Image & Video Enhancement:
-                                                <br>
-                                                e.g., low-light enhancement, super resolution, frame interpolation, speech enhancement.
-                                            </div>
-                                        </div>
-                                    </li>
-                                    <li style="margin-left: 20px;">
-                                        <div>
-                                            <div>
-                                                Image & Video Harmonization:
-                                                <br>
-                                                e.g., light harmonization, color harmonization.
-                                            </div>
-                                        </div>
-                                    </li>
-                                    <li style="margin-left: 20px;">
-                                        <div>
-                                            <div>
-                                                3D Point Cloud Understanding:
-                                                <br>
-                                                e.g., 3D object representation and reconstruction.
-                                            </div>
-                                        </div>
-                                    </li>
-                                </ul>
-                            </div>
-                        </p>
-                    </div>
-                   
-                </div>
-            </div>
-        </section>
-
-        <section id="education" class="introduction scrollto">
-
-            <div class="row clearfix">
-
-                <div class="col-3">
-                    <div class="section-heading">
-                        <h3>Yuhang Li's</h3>
-                        <h2 class="section-title">Education</h2>
-                    </div>
-                </div>
-
-                <div class="col-2-3">
-                    <!--Icon Block-->
-                    <div class="icon-block icon-top wow fadeInUp" data-wow-delay="0.1s">
-                        <!--Icon-->
-                        <div class="icon">
-                            <!-- <i class="fa fa-html5 fa-2x"></i> -->
-                            <img width="25px" src="images/education/uwa_uni.png">
-                            <h4 style="line-height:25px; display:inline">The University of Western Australia</h4>
-                        </div>
-                        <!--Icon Block Description-->
-                        <div>
-                            <p style="float: left">Visiting Researcher</p>
-                            <p style="float: right">07/2025 - present</p>
-                        </div>
-                        <div style="clear:both"></div>
-                    </div>
-                    <!--End of Icon Block-->
-
-                    <!--Icon Block-->
-                    <div class="icon-block icon-top wow fadeInUp" data-wow-delay="0.1s">
-                        <!--Icon-->
-                        <div class="icon">
-                            <!-- <i class="fa fa-html5 fa-2x"></i> -->
-                            <img width="25px" src="images/education/shanghai_uni.png">
-                            <h4 style="line-height:25px; display:inline">Shanghai University</h4>
-                        </div>
-                        <!--Icon Block Description-->
-                        <div>
-                            <p style="float: left">Digital Media Creative Engineering - Ph.D.</p>
-                            <p style="float: right">09/2019 - 06/2025</p>
-                        </div>
-                        <div style="clear:both"></div>
-                    </div>
-                    <!--End of Icon Block-->
-
-                    <!--Icon Block-->
-                    <div class="icon-block icon-top wow fadeInUp" data-wow-delay="0.1s">
-                        <!--Icon-->
-                        <div class="icon">
-                            <!-- <i class="fa fa-html5 fa-2x"></i> -->
-                            <img width="25px" src="images/education/bournemouth_uni.png">
-                            <h4 style="line-height:25px; display:inline">National Centre for Computer Animation, Bournemouth University</h4>
-                        </div>
-                        <!--Icon Block Description-->
-                        <div>
-                            <p style="float: left">Computer Animation - Visiting Ph.D.</p>
-                            <p style="float: right">09/2023 - 09/2024</p>
-                        </div>
-                        <div style="clear:both"></div>
-                    </div>
-                    <!--End of Icon Block-->
-                    
-                    <!--Icon Block-->
-                    <div class="icon-block icon-top wow fadeInUp" data-wow-delay="0.1s">
-                        <!--Icon-->
-                        <div class="icon">
-                            <!-- <i class="fa fa-html5 fa-2x"></i> -->
-                            <img width="25px" src="images/education/zhengzhou_uni.png">
-                            <h4 style="line-height:25px; display:inline">Zhengzhou University</h4>
-                        </div>
-                        <!--Icon Block Description-->
-                        <div>
-                            <p style="float: left">Computer Science - B.E.</p>
-                            <p style="float: right">09/2015 - 06/2019</p>
-                        </div>
-                        <div style="clear:both"></div>
-                    </div>
-                    <!--End of Icon Block-->
-                    
-                </div>
-            </div>
-        </section>
-
-        <section id="publications" class="introduction scrollto">
-
-            <div class="row clearfix">
-
-                <div class="col-3">
-                    <div class="section-heading">
-                        <h3>Yuhang Li's</h3>
-                        <h2 class="section-title">Selected Publications</h2>
-                        <!-- <p class="section-subtitle">* indicates joint first author.</p> -->
-                        <p class="section-subtitle">Please refer to <a href="https://scholar.google.com/citations?hl=en&user=zb8bH8gAAAAJ" target="_blank">Google Scholar</a> for an up-to-date list of my research.</p>
-                    </div>
-
-                </div>
-
-                <div class="col-2-3">
-                    <ul>
-                        <li style="margin-left: 20px; margin-bottom: 20px;" class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                            <div>
-                                <h4>
-                                    Mamba Learns in Context: Structure-Aware Domain Generalization for Multi-Task Point Cloud Understanding
-                                    <span class="highlight-tag">[Highlight]</span>
-                                </h4>
-                                <a href="https://jincenjiang.com/" target="_blank">Jincen Jiang</a>,
-                                <a href="https://qianyuzqy.github.io/" target="_blank">Qianyu Zhou</a>, 
-                                <strong>Yuhang Li</strong>,
-                                <a href="http://person.hzcu.edu.cn/details?teacherId=8432" target="_blank">Kui Su</a>, 
-                                <a href="https://cie.nwsuaf.edu.cn/szdw/js/2012110003/index.htm" target="_blank">Meili Wang</a>,
-                                <a href="https://staffprofiles.bournemouth.ac.uk/display/jchang" target="_blank">Jian Chang</a>,
-                                <a href="https://jzhang.bournemouth.ac.uk/" target="_blank">Jian Jun Zhang</a>,
-                                <a href="http://xuequanlu.com/" target="_blank">Xuequan Lu</a>.
-                                <br>
-                                <em>The IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026.</em>
-                            </div>
-                        </li>
-                        <li style="margin-left: 20px; margin-bottom: 20px;" class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                            <div>
-                                <h4>PCoTTA: Continual Test-Time Adaptation for Multi-Task Point Cloud Understanding</h4>
-                                <a href="https://jincenjiang.com/" target="_blank">Jincen Jiang</a>,
-                                <a href="https://qianyuzqy.github.io/" target="_blank">Qianyu Zhou</a>, 
-                                <strong>Yuhang Li</strong>,
-                                <a href="http://xuequanlu.com/" target="_blank">Xuequan Lu</a>,
-                                <a href="https://person.zju.edu.cn/zjuzxk#0" target="_blank">Xinkui Zhao</a>,
-                                <a href="https://cie.nwsuaf.edu.cn/szdw/js/2012110003/index.htm" target="_blank">Meili Wang</a>,
-                                <a href="https://www.cs.sjtu.edu.cn/PeopleDetail.aspx?id=86" target="_blank">Lizhuang Ma</a>,
-                                <a href="https://staffprofiles.bournemouth.ac.uk/display/jchang" target="_blank">Jian Chang</a>,
-                                <a href="https://jzhang.bournemouth.ac.uk/" target="_blank">Jian Jun Zhang</a>.
-                                <br>
-                                <em>The 38th Annual Conference on Neural Information Processing Systems (NeurIPS), 2024.</em>
-                            </div>
-                        </li>
-                        <li style="margin-left: 20px; margin-bottom: 20px;" class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                            <div>
-                                <h4>Harmony Everything! Masked Autoencoders for Video Harmonization</h4>
-                                <strong>Yuhang Li</strong>,
-                                <a href="https://jincenjiang.com/" target="_blank">Jincen Jiang</a>,
-                                <a href="https://staffprofiles.bournemouth.ac.uk/display/xyang" target="_blank">Xiaosong Yang</a>,
-                                <a href="https://sfa.shu.edu.cn/jszy/js_yjy_.htm" target="_blank">Youdong Ding</a>,
-                                <a href="https://jzhang.bournemouth.ac.uk/" target="_blank">Jian Jun Zhang</a>.
-                                <br>
-                                <em>The 32nd ACM International Conference on Multimedia (ACM MM), 2024.</em>
-                            </div>
-                        </li>
-                        <li style="margin-left: 20px; margin-bottom: 20px;" class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                            <div>
-                                <h4>DG-PIC: Domain Generalized Point-In-Context Learning for Point Cloud Understanding</h4>
-                                <a href="https://jincenjiang.com/" target="_blank">Jincen Jiang</a>,
-                                <a href="https://qianyuzqy.github.io/" target="_blank">Qianyu Zhou</a>, 
-                                <strong>Yuhang Li</strong>,
-                                <a href="http://xuequanlu.com/" target="_blank">Xuequan Lu</a>,
-                                <a href="https://cie.nwsuaf.edu.cn/szdw/js/2012110003/index.htm" target="_blank">Meili Wang</a>,
-                                <a href="https://www.cs.sjtu.edu.cn/PeopleDetail.aspx?id=86" target="_blank">Lizhuang Ma</a>,
-                                <a href="https://staffprofiles.bournemouth.ac.uk/display/jchang" target="_blank">Jian Chang</a>,
-                                <a href="https://jzhang.bournemouth.ac.uk/" target="_blank">Jian Jun Zhang</a>.
-                                <br>
-                                <em>The 18th European Conference on Computer Vision (ECCV), 2024.</em>
-                            </div>
-                        </li>
-                         <li style="margin-left: 20px; margin-bottom: 20px;" class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                            <div>
-                                <h4>Luminance domain-guided low-light image enhancement</h4>
-                                <strong>Yuhang Li</strong>,
-                                Chao Wang,
-                                Bing Liang,
-                                Feifan Cai,
-                                Youdong Ding.
-                                <br>
-                                <em>Neural Computing and Applications, 2024.</em>
-                            </div>
-                        </li>
-                         <li style="margin-left: 20px; margin-bottom: 20px;" class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                            <div>
-                                <h4>Parallel Spatio-Temporal Attention Transformer for Video Frame Interpolation</h4>
-                                Xin Nin,
-                                Feifan Cai,
-                                <strong>Yuhang Li</strong>,
-                                Youdong Ding.
-                                <br>
-                                <em>Electronics, 2024.</em>
-                            </div>
-                        </li>
-                         <li style="margin-left: 20px; margin-bottom: 20px;" class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                            <div>
-                                <h4>An Efficient Multi-Scale Attention Feature Fusion Network for 4k Video Frame Interpolation</h4>
-                                Xin Nin,
-                                <strong>Yuhang Li</strong>,
-                                Ziwei Feng,
-                                Jinhua Liu,
-                                Youdong Ding.
-                                <br>
-                                <em>Electronics, 2024.</em>
-                            </div>
-                        </li>
-                         <li style="margin-left: 20px; margin-bottom: 20px;" class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                            <div>
-                                <h4>SC2-Net: Self-supervised learning for multi-view complementarity representation and consistency fusion network</h4>
-                                Liting Huang,
-                                Xiangyang Fan,
-                                Tianlin Xia,
-                                <strong>Yuhang Li</strong>,
-                                Youdong Ding.
-                                <br>
-                                <em>Neurocomputing, 2023.</em>
-                            </div>
-                        </li>                    
-                         <li style="margin-left: 20px; margin-bottom: 20px;" class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                            <div>
-                                <h4>Multi-orientation depthwise extraction for stereo image super-resolution</h4>
-                                Xiangyang Fan,
-                                Renjia Ye,
-                                Feifan Cai,
-                                Jinhua Liu,
-                                <strong>Yuhang Li</strong>,
-                                Liting Huang,
-                                Youdong Ding.
-                                <br>
-                                <em>Signal, Image and Video Processing, 2023.</em>
-                            </div>
-                        </li>
-                         <li style="margin-left: 20px; margin-bottom: 20px;" class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                            <div>
-                                <h4>A Dual Stream Generative Adversarial Network with Phase Awareness for Speech Enhancement</h4>
-                                Xintao Liang,
-                                <strong>Yuhang Li</strong>,
-                                Xiaomin Li,
-                                Yue Zhang,
-                                Youdong Ding.
-                                <br>
-                                <em>Information, 2023.</em>
-                            </div>
-                        </li>
-                         <li style="margin-left: 20px; margin-bottom: 20px;" class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                            <div>
-                                <h4>Low-light image enhancement under non-uniform dark</h4>
-                                <strong>Yuhang Li</strong>,
-                                Feifan Cai,
-                                Yifei Tu,
-                                Youdong Ding.
-                                <br>
-                                <em>International Conference on Multimedia Modeling, 2023.</em>
-                            </div>
-                        </li>
-                         <li style="margin-left: 20px; margin-bottom: 20px;" class="icon-block wow fadeInUp" data-wow-delay="0.1s">
-                            <div>
-                                <h4>LDNet: low-light image enhancement with joint lighting and denoising</h4>
-                                <strong>Yuhang Li</strong>,
-                                Tianyanshi Liu,
-                                Jiaxin Fan,
-                                Youdong Ding.
-                                <br>
-                                <em>Machine Vision and Applications, 2023.</em>
-                            </div>
-                        </li>
-                    </ul>
-                    
-                </div>
-            </div>
-        </section>
-
-        <section id="honors" class="introduction scrollto">
-
-            <div class="row clearfix">
-
-                <div class="col-3">
-                    <div class="section-heading">
-                        <h3>Yuhang Li's</h3>
-                        <h2 class="section-title">Honors & Awards</h2>
-                    </div>
-                </div>
-                <div class="col-2-3">
-                    <div class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                        <table width="100%">
-                            <tbody>
-                                <tr>
-                                    <td width="70%">
-                                        <p style="margin: 0; padding: 0;">
-                                            National Scholarship of China
-                                        </p>
-                                    </td>
-                                    <td width="30%">
-                                        <p style="margin: 0; padding: 0; float: right;">
-                                            2023
-                                        </p>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td width="70%">
-                                        <p style="margin: 0; padding: 0;">
-                                            Nomination for "Annual Person" of Shanghai University
-                                        </p>
-                                    </td>
-                                    <td width="30%">
-                                        <p style="margin: 0; padding: 0; float: right;">
-                                            2023
-                                        </p>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td width="70%">
-                                        <p style="margin: 0; padding: 0;">
-                                            Shanghai University First Class Academic Scholarship
-                                        </p>
-                                    </td>
-                                    <td width="30%">
-                                        <p style="margin: 0; padding: 0; float: right;">
-                                            2020 - 2023
-                                        </p>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td width="70%">
-                                        <p style="margin: 0; padding: 0;">
-                                            Shanghai University Merit Student
-                                        </p>
-                                    </td>
-                                    <td width="30%">
-                                        <p style="margin: 0; padding: 0; float: right;">
-                                            2020 - 2023
-                                        </p>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td width="70%">
-                                        <p style="margin: 0; padding: 0;">
-                                            Second Prize of "Huawei Cup" 17th China Graduate Student Mathematical Modeling Competition
-                                        </p>
-                                    </td>
-                                    <td width="30%">
-                                        <p style="margin: 0; padding: 0; float: right;">
-                                            2020
-                                        </p>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td width="70%">
-                                        <p style="margin: 0; padding: 0;">
-                                            Second Prize of the 10th China Collegiate Computing Competition
-                                        </p>
-                                    </td>
-                                    <td width="30%">
-                                        <p style="margin: 0; padding: 0; float: right;">
-                                            2017
-                                        </p>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td width="70%">
-                                        <p style="margin: 0; padding: 0;">
-                                            Zhengzhou University First Class Academic Scholarship
-                                        </p>
-                                    </td>
-                                    <td width="30%">
-                                        <p style="margin: 0; padding: 0; float: right;">
-                                            2017 & 2019
-                                        </p>
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td width="70%">
-                                        <p style="margin: 0; padding: 0;">
-                                            Zhengzhou University Merit Student
-                                        </p>
-                                    </td>
-                                    <td width="30%">
-                                        <p style="margin: 0; padding: 0; float: right;">
-                                            2016 - 2019
-                                        </p>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-                
-            </div>
-        </section>
-        
-        <section id="services" class="introduction scrollto">
-
-            <div class="row clearfix">
-
-                <div class="col-3">
-                    <div class="section-heading">
-                        <h3>Yuhang Li's</h3>
-                        <h2 class="section-title">Academic Services</h2>
-                        <p class="section-subtitle">I serve in international conferences and journals as a reviewer and teaching assistant in Undergraduate/Graduate Fundamental Courses.</p>
-                    </div>
-                </div>
-                <div class="col-2-3">
-                    <div class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                        <div>
-                            <P>
-                                <strong>Reviewer:</strong>
-                            </P>
-                        </div>
-                        <div>
-                            <table width="100%">
-                                <tbody>
-                                    <tr>
-                                        <td width="70%">
-                                            <p style="margin: 0; padding: 0;">
-                                                ACM Multimedia
-                                            </p>
-                                        </td>
-                                        <td>
-                                            <p style="margin: 0; padding: 0; float: right;">
-                                                2024
-                                            </p>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td width="70%">
-                                            <p style="margin: 0; padding: 0;">
-                                                Neurocomputing
-                                            </p>
-                                        </td>
-                                        <td>
-                                            <p style="margin: 0; padding: 0; float: right;">
-                                                2023
-                                            </p>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td width="70%">
-                                            <p style="margin: 0; padding: 0;">
-                                                The Visual Computer
-                                            </p>
-                                        </td>
-                                        <td>
-                                            <p style="margin: 0; padding: 0; float: right;">
-                                                2021 - 2022
-                                            </p>
-                                        </td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
-                    <div class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                        <div style="margin-top: 40px;">
-                            <P>
-                                <strong>Teaching Assistant:</strong>
-                            </P>
-                        </div>
-                        <div>
-                            <table width="100%">
-                                <tbody>
-                                    <tr>
-                                        <td width="70%">
-                                            <p style="margin: 0; padding: 0;">
-                                                Computer Graphics
-                                            </p>
-                                        </td>
-                                        <td width="30%">
-                                            <p style="margin: 0; padding: 0; float: right;">
-                                                2020 - 2023
-                                            </p>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td width="70%">
-                                            <p style="margin: 0; padding: 0;">
-                                                Academic Paper Writing
-                                            </p>
-                                        </td>
-                                        <td width="30%">
-                                            <p style="margin: 0; padding: 0; float: right;">
-                                                2022
-                                            </p>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td width="70%">
-                                            <p style="margin: 0; padding: 0;">
-                                                Introduction to Film Technology
-                                            </p>
-                                        </td>
-                                        <td width="30%">
-                                            <p style="margin: 0; padding: 0; float: right;">
-                                                2022
-                                            </p>
-                                        </td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
+        <div class="hero-art" aria-hidden="true">
+            <div class="moon-glow"></div>
+            <div class="astro-parallax">
+                <div class="astro" title="Say hi!">
+                    <div class="astro-body">
+                        <img src="img/astronaut.png" alt="" width="870" height="880" fetchpriority="high">
+                        <span class="flag-text"><span class="l-en">Hi!</span><span class="l-zh">你好</span></span>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </div>
+    <a class="scroll-cue" href="#about" aria-label="Scroll to About"><span></span></a>
+</section>
 
-        <section id="activities" class="introduction scrollto">
+<!-- ================= Main ================= -->
+<main id="main">
 
-            <div class="row clearfix">
-
-                <div class="col-3">
-                    <div class="section-heading">
-                        <h3>Yuhang Li's</h3>
-                        <h2 class="section-title">Activities</h2>
-                        <p class="section-subtitle">I serve as volunteer in some international conferences and festivals.</p>
-                    </div>
-                </div>
-                <div class="col-2-3">
-                    <div class="icon-block wow fadeInUp" data-wow-delay="0.05s">
-                        <div>
-                            <P>
-                                <strong>Volunteer:</strong>
-                            </P>
-                        </div>
-                        <div>
-                            <table width="100%">
-                                <tbody>
-                                    <tr>
-                                        <td width="70%">
-                                            <p style="margin: 0; padding: 0;">
-                                                The 6th international summit forum for motion picture special effects
-                                            </p>
-                                        </td>
-                                        <td width="30%">
-                                            <p style="margin: 0; padding: 0; float: right">
-                                                Nov. 2022
-                                            </p>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td width="70%">
-                                            <p style="margin: 0; padding: 0;">
-                                                Cultivation of Chinese Film Special Effects Artists
-                                            </p>
-                                        </td>
-                                        <td width="30%">
-                                            <p style="margin: 0; padding: 0; float: right">
-                                                Nov. 2022
-                                            </p>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td width="70%">
-                                            <p style="margin: 0; padding: 0;">
-                                                The 27th Shanghai TV festival
-                                            </p>
-                                        </td>
-                                        <td width="30%">
-                                            <p style="margin: 0; padding: 0; float: right">
-                                                Dec. 2021
-                                            </p>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td width="70%">
-                                            <p style="margin: 0; padding: 0;">
-                                                The 5th international summit forum for motion picture special effects
-                                            </p>
-                                        </td>
-                                        <td width="30%">
-                                            <p style="margin: 0; padding: 0; float: right">
-                                                Oct. 2021
-                                            </p>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td width="70%">
-                                            <p style="margin: 0; padding: 0;">
-                                                The 22nd China international industry fair
-                                            </p>
-                                        </td>
-                                        <td width="30%">
-                                            <p style="margin: 0; padding: 0; float: right">
-                                                Jun. 2021
-                                            </p>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td width="70%">
-                                            <p style="margin: 0; padding: 0;"> 
-                                                The 4th international summit forum for motion picture special effects
-                                            </p>
-                                        </td>
-                                        <td width="30%">
-                                            <p style="margin: 0; padding: 0; float: right">
-                                                Dec. 2019
-                                            </p>
-                                        </td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
-                </div>
+    <!-- About -->
+    <section id="about" class="section">
+        <div class="section-head">
+            <span class="section-index">01</span>
+            <h2><span class="l-en">About</span><span class="l-zh">个人简介</span></h2>
+        </div>
+        <div class="section-body">
+            <div class="bio l-en reveal">
+                <p>
+                    I am a Lecturer in Digital Media Art at the College of Arts Technology and Management,
+                    <a href="https://www.sta.edu.cn/" target="_blank" rel="noopener">Shanghai Theatre Academy</a> (STA).
+                    I received my Ph.D. in Digital Media Creative Engineering from the
+                    <a href="https://sfa.shu.edu.cn/" target="_blank" rel="noopener">Shanghai Film Academy, Shanghai University</a> in 2025,
+                    supervised by <a href="https://sfa.shu.edu.cn/jszy/js_yjy_.htm" target="_blank" rel="noopener">Prof. Youdong Ding</a>,
+                    with a dissertation on illumination enhancement and harmonization for images and videos.
+                    During my Ph.D., I was a CSC-funded visiting Ph.D. student at the
+                    <a href="https://www.bournemouth.ac.uk/about/our-faculties/faculty-media-communication/national-centre-computer-animation" target="_blank" rel="noopener">National Centre for Computer Animation (NCCA)</a>,
+                    <a href="https://www.bournemouth.ac.uk/" target="_blank" rel="noopener">Bournemouth University</a>, U.K., working with
+                    <a href="https://staffprofiles.bournemouth.ac.uk/display/xyang" target="_blank" rel="noopener">Prof. Xiaosong Yang</a>.
+                    After graduating, I joined <a href="https://www.uwa.edu.au/" target="_blank" rel="noopener">The University of Western Australia</a>
+                    as a research assistant with <a href="http://xuequanlu.com/" target="_blank" rel="noopener">Dr. Xuequan Lu</a>, working on 3D vision and geometric learning.
+                    I received my B.E. in Computer Science from <a href="https://www.zzu.edu.cn/" target="_blank" rel="noopener">Zhengzhou University</a> in 2019.
+                </p>
+                <p>
+                    My research sits between computer vision and digital media art. I have worked on
+                    <strong>image and video enhancement</strong>, <strong>image and video harmonization</strong>, and
+                    <strong>3D point cloud understanding</strong>. I am now focusing on dynamic 3D representations such as
+                    <strong>3D/4D Gaussian Splatting</strong> and how they can serve <strong>virtual production</strong>:
+                    capturing real scenes and performances as explorable 3D spaces, then re-framing them with virtual cameras
+                    to create new shots for film, theatre and dance.
+                </p>
             </div>
-        </section>
+            <div class="bio l-zh reveal" lang="zh-CN">
+                <p>
+                    我目前是<a href="https://www.sta.edu.cn/" target="_blank" rel="noopener">上海戏剧学院</a>艺术科技与管理学院数字媒体艺术专业讲师。
+                    2025 年博士毕业于<a href="https://sfa.shu.edu.cn/" target="_blank" rel="noopener">上海大学上海电影学院</a>数字媒体创意工程专业（硕博连读），
+                    导师为<a href="https://sfa.shu.edu.cn/jszy/js_yjy_.htm" target="_blank" rel="noopener">丁友东教授</a>，博士论文题为《面向图像视频处理的光照增强与协调算法研究》。
+                    博士期间获国家留学基金委资助，赴英国<a href="https://www.bournemouth.ac.uk/" target="_blank" rel="noopener">伯恩茅斯大学</a><a href="https://www.bournemouth.ac.uk/about/our-faculties/faculty-media-communication/national-centre-computer-animation" target="_blank" rel="noopener">国家计算机动画中心（NCCA）</a>联合培养，
+                    合作导师为 <a href="https://staffprofiles.bournemouth.ac.uk/display/xyang" target="_blank" rel="noopener">Xiaosong Yang 教授</a>。
+                    博士毕业后，在<a href="https://www.uwa.edu.au/" target="_blank" rel="noopener">澳大利亚西澳大学</a>担任研究助理，与 <a href="http://xuequanlu.com/" target="_blank" rel="noopener">Xuequan Lu 博士</a>合作开展三维视觉与几何学习研究。
+                    2019 年本科毕业于<a href="https://www.zzu.edu.cn/" target="_blank" rel="noopener">郑州大学</a>计算机科学与技术专业。
+                </p>
+                <p>
+                    我的研究处于计算机视觉与数字媒体艺术的交叉领域，曾围绕<strong>图像与视频增强</strong>、<strong>图像与视频协调</strong>以及<strong>三维点云理解</strong>开展工作。
+                    目前聚焦 <strong>3D/4D 高斯</strong>等动态三维表征在<strong>虚拟制片</strong>中的应用：将真实场景与表演记录为可进入、可重新取景的三维空间，
+                    再借助虚拟摄影机组织新的镜头，服务影视、戏剧与舞蹈等表演艺术的数字化创作。
+                </p>
+            </div>
 
-    </main>
-    <!--End Main Content Area-->
-
-
-    <!--Footer-->
-    <footer id="landing-footer" class="clearfix">
-        <div class="row clearfix">
-
-            <p id="copyright" class="col-2">Copyright &copy; <strong>Yuhang Li</strong>. &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp Last update: Sep. 2024</p>
-
-            <!--Social Icons in Footer-->
-            <ul class="col-2 social-icons">
-                <li>
-                    <a target="_blank" title="Google" href="https://scholar.google.com/citations?hl=en&user=zb8bH8gAAAAJ">
-                        <i class="fa fa-google fa-1x"></i><span>Google</span>
-                    </a>
+            <h3 class="sub-title"><span class="l-en">Research Interests</span><span class="l-zh">研究方向</span></h3>
+            <ul class="interests">
+                <li class="interest reveal">
+                    <span class="interest-icon"><svg><use href="#i-enhance"/></svg></span>
+                    <div>
+                        <h4><span class="l-en">Image &amp; Video Enhancement</span><span class="l-zh">图像与视频增强</span></h4>
+                        <p><span class="l-en">Low-light enhancement, super-resolution, frame interpolation and denoising.</span><span class="l-zh">低照度增强、超分辨率、视频插帧与去噪。</span></p>
+                    </div>
                 </li>
-                <li>
-                    <a target="_blank" title="Github" href="https://github.com/YuhangLi-li">
-                        <i class="fa fa-github fa-1x"></i><span>Github</span>
-                    </a>
+                <li class="interest reveal">
+                    <span class="interest-icon"><svg><use href="#i-harmony"/></svg></span>
+                    <div>
+                        <h4><span class="l-en">Image &amp; Video Harmonization</span><span class="l-zh">图像与视频协调</span></h4>
+                        <p><span class="l-en">Making composited foregrounds match their backgrounds in lighting and colour.</span><span class="l-zh">让合成画面中的前景与背景在光照与色彩上保持一致。</span></p>
+                    </div>
+                </li>
+                <li class="interest reveal">
+                    <span class="interest-icon"><svg><use href="#i-cloud"/></svg></span>
+                    <div>
+                        <h4><span class="l-en">3D Vision &amp; Point Clouds</span><span class="l-zh">三维视觉与点云理解</span></h4>
+                        <p><span class="l-en">Multi-task point cloud learning, domain generalization and test-time adaptation.</span><span class="l-zh">多任务点云学习、领域泛化与测试时自适应。</span></p>
+                    </div>
+                </li>
+                <li class="interest reveal">
+                    <span class="interest-icon"><svg><use href="#i-camera"/></svg></span>
+                    <div>
+                        <h4><span class="l-en">Dynamic 3D for Virtual Production</span><span class="l-zh">面向虚拟制片的动态三维影像</span></h4>
+                        <p><span class="l-en">4D Gaussian scenes, virtual camera work and shot design on LED stages.</span><span class="l-zh">4D 高斯动态场景构建、虚拟摄影机调度与 LED 虚拟拍摄中的镜头创作。</span></p>
+                    </div>
                 </li>
             </ul>
-            <!--End of Social Icons in Footer-->
         </div>
-    </footer>
-    <!--End of Footer-->
+    </section>
 
+    <!-- News -->
+    <section id="news" class="section">
+        <div class="section-head">
+            <span class="section-index">02</span>
+            <h2><span class="l-en">News</span><span class="l-zh">最新动态</span></h2>
+        </div>
+        <div class="section-body">
+            <ul class="news reveal">
+                <li><time datetime="2026-08" data-date="2026-08">Aug 2026</time><span><span class="l-en">Joined the College of Arts Technology and Management, <span class="hl">Shanghai Theatre Academy</span>, as a Lecturer in Digital Media Art.</span><span class="l-zh">入职<span class="hl">上海戏剧学院</span>艺术科技与管理学院，任数字媒体艺术专业讲师。</span></span></li>
+                <li><time datetime="2026-06" data-date="2026-06">Jun 2026</time><span><span class="l-en">Our paper <a href="#pub-regen3d">ReGen3D</a> is accepted to <span class="hl">ECCV 2026</span>!</span><span class="l-zh">合作论文 <a href="#pub-regen3d">ReGen3D</a> 被 <span class="hl">ECCV 2026</span> 接收！</span></span></li>
+                <li><time datetime="2026-06" data-date="2026-06">Jun 2026</time><span><span class="l-en">Attended CVPR 2026 in Denver, USA.</span><span class="l-zh">赴美国丹佛参加 CVPR 2026。</span></span></li>
+                <li><time datetime="2026-04" data-date="2026-04">Apr 2026</time><span><span class="l-en">Our <a href="#pub-sadg">CVPR 2026 paper</a> is selected as a <span class="hl">Highlight</span>!</span><span class="l-zh"><a href="#pub-sadg">CVPR 2026 论文</a>入选 <span class="hl">Highlight</span>！</span></span></li>
+                <li><time datetime="2026-02" data-date="2026-02">Feb 2026</time><span><span class="l-en">Our paper <a href="#pub-sadg">Mamba Learns in Context</a> is accepted to <span class="hl">CVPR 2026</span>!</span><span class="l-zh">合作论文 <a href="#pub-sadg">Mamba Learns in Context</a> 被 <span class="hl">CVPR 2026</span> 接收！</span></span></li>
+                <li><time datetime="2025-07" data-date="2025-07">Jul 2025</time><span><span class="l-en">Joined The University of Western Australia as a research assistant, working with Dr. Xuequan Lu.</span><span class="l-zh">赴澳大利亚西澳大学任研究助理，与 Xuequan Lu 博士合作。</span></span></li>
+                <li><time datetime="2025-06" data-date="2025-06">Jun 2025</time><span><span class="l-en">Received my Ph.D. from Shanghai University, and was named an <span class="hl">Outstanding Graduate of Shanghai</span>.</span><span class="l-zh">博士毕业于上海大学，获评<span class="hl">上海市优秀毕业生</span>。</span></span></li>
+            </ul>
+            <ul class="news news-more" id="news-more" hidden>
+                <li><time datetime="2024-09" data-date="2024-09">Sep 2024</time><span><span class="l-en">Our paper <a href="#pub-pcotta">PCoTTA</a> is accepted to <span class="hl">NeurIPS 2024</span>!</span><span class="l-zh">合作论文 <a href="#pub-pcotta">PCoTTA</a> 被 <span class="hl">NeurIPS 2024</span> 接收！</span></span></li>
+                <li><time datetime="2024-07" data-date="2024-07">Jul 2024</time><span><span class="l-en">My paper <a href="#pub-vhmae">Harmony Everything!</a> is accepted to <span class="hl">ACM MM 2024</span>!</span><span class="l-zh">第一作者论文 <a href="#pub-vhmae">Harmony Everything!</a> 被 <span class="hl">ACM MM 2024</span> 接收！</span></span></li>
+                <li><time datetime="2024-07" data-date="2024-07">Jul 2024</time><span><span class="l-en">Our paper <a href="#pub-dgpic">DG-PIC</a> is accepted to <span class="hl">ECCV 2024</span>!</span><span class="l-zh">合作论文 <a href="#pub-dgpic">DG-PIC</a> 被 <span class="hl">ECCV 2024</span> 接收！</span></span></li>
+                <li><time datetime="2024-03" data-date="2024-03">Mar 2024</time><span><span class="l-en">My paper on <a href="#pub-luminance">luminance domain-guided low-light enhancement</a> is accepted to <span class="hl">Neural Computing and Applications</span>!</span><span class="l-zh">第一作者论文（<a href="#pub-luminance">亮度域引导的低照度增强</a>）被 <span class="hl">Neural Computing and Applications</span> 接收！</span></span></li>
+                <li><time datetime="2023-11" data-date="2023-11">Nov 2023</time><span><span class="l-en">Received the <span class="hl">National Scholarship</span> for doctoral students.</span><span class="l-zh">获<span class="hl">博士研究生国家奖学金</span>。</span></span></li>
+                <li><time datetime="2023-09" data-date="2023-09">Sep 2023</time><span><span class="l-en">Awarded a China Scholarship Council (CSC) grant to visit NCCA, Bournemouth University, as a joint Ph.D. student.</span><span class="l-zh">获国家留学基金委（CSC）资助，赴英国伯恩茅斯大学 NCCA 联合培养。</span></span></li>
+            </ul>
+            <button class="text-btn" type="button" data-toggle="news-more" aria-controls="news-more" aria-expanded="false"
+                    data-en-closed="Show older news" data-en-open="Show less" data-zh-closed="查看更早动态" data-zh-open="收起">
+                <span class="btn-label">Show older news</span><svg><use href="#i-chevron"/></svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications" class="section">
+        <div class="section-head">
+            <span class="section-index">03</span>
+            <h2><span class="l-en">Publications</span><span class="l-zh">发表论文</span></h2>
+            <p class="section-note"><span class="l-en">* Equal contribution</span><span class="l-zh">* 共同第一作者</span></p>
+            <a class="section-link" href="https://scholar.google.com/citations?user=zb8bH8gAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+                <svg><use href="#i-scholar"/></svg><span class="l-en">Full list on Google Scholar</span><span class="l-zh">完整列表见 Google Scholar</span><span class="arrow" aria-hidden="true">→</span>
+            </a>
+        </div>
+        <div class="section-body">
+            <h3 class="sub-title"><span class="l-en">Selected Publications</span><span class="l-zh">代表性论文</span></h3>
+
+            <ul class="pubs">
+                <li class="pub reveal" id="pub-regen3d">
+                    <a class="pub-thumb" href="img/publications/ReGen3D.jpg" data-lightbox="pubs" data-caption="ReGen3D (ECCV 2026)">
+                        <img src="img/publications/thumb/ReGen3D.jpg" alt="Overview of ReGen3D" loading="lazy" width="640" height="326">
+                        <span class="venue">ECCV 2026</span>
+                    </a>
+                    <div class="pub-body">
+                        <div class="pub-title">ReGen3D: Generalizable Unified Representation Learning for 3D Understanding</div>
+                        <div class="pub-authors">
+                            Haotian Zhang*,
+                            <a href="https://www.jincenjiang.com/" target="_blank" rel="noopener">Jincen Jiang</a>*,
+                            <span class="me">Yuhang Li</span>,
+                            <a href="https://jzhang.bournemouth.ac.uk/" target="_blank" rel="noopener">Jian Jun Zhang</a>,
+                            <a href="https://cie.nwsuaf.edu.cn/szdw/js/2012110003/index.htm" target="_blank" rel="noopener">Meili Wang</a>,
+                            <a href="https://staffprofiles.bournemouth.ac.uk/display/jchang" target="_blank" rel="noopener">Jian Chang</a>
+                        </div>
+                        <div class="pub-venue">The 19th European Conference on Computer Vision (ECCV), 2026</div>
+                        <div class="pub-links">
+                            <a class="chip" href="https://doi.org/10.1007/978-3-032-37432-5_27" target="_blank" rel="noopener">Paper</a>
+                            <button class="chip bib-btn" type="button" aria-expanded="false">BibTeX</button>
+                        </div>
+                        <div class="bibtex" hidden><button class="icon-btn copy" type="button" title="Copy BibTeX" aria-label="Copy BibTeX"><svg><use href="#i-copy"/></svg></button><pre>@inproceedings{zhang2026regen3d,
+    title     = {ReGen3D: Generalizable Unified Representation Learning for 3D Understanding},
+    author    = {Zhang, Haotian and Jiang, Jincen and Li, Yuhang and Zhang, Jian Jun and Wang, Meili and Chang, Jian},
+    booktitle = {European Conference on Computer Vision (ECCV)},
+    pages     = {471--490},
+    year      = {2026},
+    publisher = {Springer}
+}</pre></div>
+                    </div>
+                </li>
+
+                <li class="pub reveal" id="pub-sadg">
+                    <a class="pub-thumb" href="img/publications/SADG.jpg" data-lightbox="pubs" data-caption="Mamba Learns in Context (CVPR 2026)">
+                        <img src="img/publications/thumb/SADG.jpg" alt="Overview of the structure-aware domain generalization framework" loading="lazy" width="640" height="325">
+                        <span class="venue">CVPR 2026</span>
+                    </a>
+                    <div class="pub-body">
+                        <div class="pub-title">Mamba Learns in Context: Structure-Aware Domain Generalization for Multi-Task Point Cloud Understanding <span class="award">Highlight</span></div>
+                        <div class="pub-authors">
+                            <a href="https://www.jincenjiang.com/" target="_blank" rel="noopener">Jincen Jiang</a>,
+                            <a href="https://qianyuzqy.github.io/" target="_blank" rel="noopener">Qianyu Zhou</a>,
+                            <span class="me">Yuhang Li</span>,
+                            <a href="http://person.hzcu.edu.cn/details?teacherId=8432" target="_blank" rel="noopener">Kui Su</a>,
+                            <a href="https://cie.nwsuaf.edu.cn/szdw/js/2012110003/index.htm" target="_blank" rel="noopener">Meili Wang</a>,
+                            <a href="https://staffprofiles.bournemouth.ac.uk/display/jchang" target="_blank" rel="noopener">Jian Chang</a>,
+                            <a href="https://jzhang.bournemouth.ac.uk/" target="_blank" rel="noopener">Jian Jun Zhang</a>,
+                            <a href="http://xuequanlu.com/" target="_blank" rel="noopener">Xuequan Lu</a>
+                        </div>
+                        <div class="pub-venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026</div>
+                        <div class="pub-links">
+                            <a class="chip" href="https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Mamba_Learns_in_Context_Structure-Aware_Domain_Generalization_for_Multi-Task_Point_CVPR_2026_paper.html" target="_blank" rel="noopener">Paper</a>
+                            <a class="chip" href="https://arxiv.org/abs/2603.20739" target="_blank" rel="noopener">arXiv</a>
+                            <a class="chip" href="https://openaccess.thecvf.com/content/CVPR2026/supplemental/Jiang_Mamba_Learns_in_CVPR_2026_supplemental.pdf" target="_blank" rel="noopener">Supp</a>
+                            <button class="chip bib-btn" type="button" aria-expanded="false">BibTeX</button>
+                        </div>
+                        <div class="bibtex" hidden><button class="icon-btn copy" type="button" title="Copy BibTeX" aria-label="Copy BibTeX"><svg><use href="#i-copy"/></svg></button><pre>@InProceedings{Jiang_2026_CVPR,
+    author    = {Jiang, Jincen and Zhou, Qianyu and Li, Yuhang and Su, Kui and Wang, Meili and Chang, Jian and Zhang, Jian Jun and Lu, Xuequan},
+    title     = {Mamba Learns in Context: Structure-Aware Domain Generalization for Multi-Task Point Cloud Understanding},
+    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+    month     = {June},
+    year      = {2026},
+    pages     = {39098-39110}
+}</pre></div>
+                    </div>
+                </li>
+
+                <li class="pub reveal" id="pub-pcotta">
+                    <a class="pub-thumb" href="img/publications/PCoTTA.jpg" data-lightbox="pubs" data-caption="PCoTTA (NeurIPS 2024)">
+                        <img src="img/publications/thumb/PCoTTA.jpg" alt="Overview of PCoTTA" loading="lazy" width="640" height="295">
+                        <span class="venue">NeurIPS 2024</span>
+                    </a>
+                    <div class="pub-body">
+                        <div class="pub-title">PCoTTA: Continual Test-Time Adaptation for Multi-Task Point Cloud Understanding</div>
+                        <div class="pub-authors">
+                            <a href="https://www.jincenjiang.com/" target="_blank" rel="noopener">Jincen Jiang</a>,
+                            <a href="https://qianyuzqy.github.io/" target="_blank" rel="noopener">Qianyu Zhou</a>,
+                            <span class="me">Yuhang Li</span>,
+                            <a href="https://person.zju.edu.cn/zjuzxk#0" target="_blank" rel="noopener">Xinkui Zhao</a>,
+                            <a href="https://cie.nwsuaf.edu.cn/szdw/js/2012110003/index.htm" target="_blank" rel="noopener">Meili Wang</a>,
+                            <a href="https://www.cs.sjtu.edu.cn/PeopleDetail.aspx?id=86" target="_blank" rel="noopener">Lizhuang Ma</a>,
+                            <a href="https://staffprofiles.bournemouth.ac.uk/display/jchang" target="_blank" rel="noopener">Jian Chang</a>,
+                            <a href="https://jzhang.bournemouth.ac.uk/" target="_blank" rel="noopener">Jian Jun Zhang</a>,
+                            <a href="http://xuequanlu.com/" target="_blank" rel="noopener">Xuequan Lu</a>
+                        </div>
+                        <div class="pub-venue">The 38th Annual Conference on Neural Information Processing Systems (NeurIPS), 2024</div>
+                        <div class="pub-links">
+                            <a class="chip" href="https://proceedings.neurips.cc/paper_files/paper/2024/file/ae8b0b5838ba510daff1198474e7b984-Paper-Conference.pdf" target="_blank" rel="noopener">Paper</a>
+                            <a class="chip" href="https://arxiv.org/abs/2411.00632" target="_blank" rel="noopener">arXiv</a>
+                            <button class="chip bib-btn" type="button" aria-expanded="false">BibTeX</button>
+                        </div>
+                        <div class="bibtex" hidden><button class="icon-btn copy" type="button" title="Copy BibTeX" aria-label="Copy BibTeX"><svg><use href="#i-copy"/></svg></button><pre>@inproceedings{jiang2024pcotta,
+    title     = {PCoTTA: Continual Test-Time Adaptation for Multi-Task Point Cloud Understanding},
+    author    = {Jiang, Jincen and Zhou, Qianyu and Li, Yuhang and Zhao, Xinkui and Wang, Meili and Ma, Lizhuang and Chang, Jian and Zhang, Jian Jun and Lu, Xuequan},
+    booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+    volume    = {37},
+    pages     = {96229--96253},
+    year      = {2024}
+}</pre></div>
+                    </div>
+                </li>
+
+                <li class="pub reveal" id="pub-vhmae">
+                    <a class="pub-thumb" href="img/publications/VHMAE.jpg" data-lightbox="pubs" data-caption="Harmony Everything! (ACM MM 2024)">
+                        <img src="img/publications/thumb/VHMAE.jpg" alt="Overview of the video harmonization framework" loading="lazy" width="640" height="309">
+                        <span class="venue">ACM MM 2024</span>
+                    </a>
+                    <div class="pub-body">
+                        <div class="pub-title">Harmony Everything! Masked Autoencoders for Video Harmonization</div>
+                        <div class="pub-authors">
+                            <span class="me">Yuhang Li</span>*,
+                            <a href="https://www.jincenjiang.com/" target="_blank" rel="noopener">Jincen Jiang</a>*,
+                            <a href="https://staffprofiles.bournemouth.ac.uk/display/xyang" target="_blank" rel="noopener">Xiaosong Yang</a>,
+                            <a href="https://sfa.shu.edu.cn/jszy/js_yjy_.htm" target="_blank" rel="noopener">Youdong Ding</a>,
+                            <a href="https://jzhang.bournemouth.ac.uk/" target="_blank" rel="noopener">Jian Jun Zhang</a>
+                        </div>
+                        <div class="pub-venue">The 32nd ACM International Conference on Multimedia (ACM MM), 2024</div>
+                        <div class="pub-links">
+                            <a class="chip" href="https://dl.acm.org/doi/10.1145/3664647.3680800" target="_blank" rel="noopener">Paper</a>
+                            <button class="chip bib-btn" type="button" aria-expanded="false">BibTeX</button>
+                        </div>
+                        <div class="bibtex" hidden><button class="icon-btn copy" type="button" title="Copy BibTeX" aria-label="Copy BibTeX"><svg><use href="#i-copy"/></svg></button><pre>@inproceedings{li2024harmony,
+    title     = {Harmony Everything! Masked Autoencoders for Video Harmonization},
+    author    = {Li, Yuhang and Jiang, Jincen and Yang, Xiaosong and Ding, Youdong and Zhang, Jian Jun},
+    booktitle = {Proceedings of the 32nd ACM International Conference on Multimedia},
+    pages     = {8536--8545},
+    year      = {2024}
+}</pre></div>
+                    </div>
+                </li>
+
+                <li class="pub reveal" id="pub-dgpic">
+                    <a class="pub-thumb" href="img/publications/DGPIC.jpg" data-lightbox="pubs" data-caption="DG-PIC (ECCV 2024)">
+                        <img src="img/publications/thumb/DGPIC.jpg" alt="Overview of DG-PIC" loading="lazy" width="640" height="367">
+                        <span class="venue">ECCV 2024</span>
+                    </a>
+                    <div class="pub-body">
+                        <div class="pub-title">DG-PIC: Domain Generalized Point-In-Context Learning for Point Cloud Understanding</div>
+                        <div class="pub-authors">
+                            <a href="https://www.jincenjiang.com/" target="_blank" rel="noopener">Jincen Jiang</a>,
+                            <a href="https://qianyuzqy.github.io/" target="_blank" rel="noopener">Qianyu Zhou</a>,
+                            <span class="me">Yuhang Li</span>,
+                            <a href="http://xuequanlu.com/" target="_blank" rel="noopener">Xuequan Lu</a>,
+                            <a href="https://cie.nwsuaf.edu.cn/szdw/js/2012110003/index.htm" target="_blank" rel="noopener">Meili Wang</a>,
+                            <a href="https://www.cs.sjtu.edu.cn/PeopleDetail.aspx?id=86" target="_blank" rel="noopener">Lizhuang Ma</a>,
+                            <a href="https://staffprofiles.bournemouth.ac.uk/display/jchang" target="_blank" rel="noopener">Jian Chang</a>,
+                            <a href="https://jzhang.bournemouth.ac.uk/" target="_blank" rel="noopener">Jian Jun Zhang</a>
+                        </div>
+                        <div class="pub-venue">The 18th European Conference on Computer Vision (ECCV), 2024</div>
+                        <div class="pub-links">
+                            <a class="chip" href="https://link.springer.com/chapter/10.1007/978-3-031-72658-3_26" target="_blank" rel="noopener">Paper</a>
+                            <a class="chip" href="https://arxiv.org/abs/2407.08801" target="_blank" rel="noopener">arXiv</a>
+                            <button class="chip bib-btn" type="button" aria-expanded="false">BibTeX</button>
+                        </div>
+                        <div class="bibtex" hidden><button class="icon-btn copy" type="button" title="Copy BibTeX" aria-label="Copy BibTeX"><svg><use href="#i-copy"/></svg></button><pre>@inproceedings{jiang2024dg,
+    title     = {DG-PIC: Domain Generalized Point-In-Context Learning for Point Cloud Understanding},
+    author    = {Jiang, Jincen and Zhou, Qianyu and Li, Yuhang and Lu, Xuequan and Wang, Meili and Ma, Lizhuang and Chang, Jian and Zhang, Jian Jun},
+    booktitle = {European Conference on Computer Vision (ECCV)},
+    pages     = {455--474},
+    year      = {2024},
+    publisher = {Springer}
+}</pre></div>
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="pubs pubs-compact">
+                <li class="pub-c reveal" id="pub-luminance">
+                    <span class="venue-tag">NCA 2024</span>
+                    <div class="pub-body">
+                        <div class="pub-title">Luminance Domain-Guided Low-Light Image Enhancement</div>
+                        <div class="pub-authors"><span class="me">Yuhang Li</span>, Chao Wang, Bing Liang, Feifan Cai, <a href="https://sfa.shu.edu.cn/jszy/js_yjy_.htm" target="_blank" rel="noopener">Youdong Ding</a></div>
+                        <div class="pub-venue">Neural Computing and Applications, 36(21): 13187–13203, 2024</div>
+                        <div class="pub-links">
+                            <a class="chip" href="https://doi.org/10.1007/s00521-024-09687-x" target="_blank" rel="noopener">Paper</a>
+                            <button class="chip bib-btn" type="button" aria-expanded="false">BibTeX</button>
+                        </div>
+                        <div class="bibtex" hidden><button class="icon-btn copy" type="button" title="Copy BibTeX" aria-label="Copy BibTeX"><svg><use href="#i-copy"/></svg></button><pre>@article{li2024luminance,
+    title     = {Luminance Domain-Guided Low-Light Image Enhancement},
+    author    = {Li, Yuhang and Wang, Chao and Liang, Bing and Cai, Feifan and Ding, Youdong},
+    journal   = {Neural Computing and Applications},
+    volume    = {36},
+    number    = {21},
+    pages     = {13187--13203},
+    year      = {2024},
+    publisher = {Springer}
+}</pre></div>
+                    </div>
+                </li>
+                <li class="pub-c reveal" id="pub-ldnet">
+                    <span class="venue-tag">MVA 2023</span>
+                    <div class="pub-body">
+                        <div class="pub-title">LDNet: Low-Light Image Enhancement with Joint Lighting and Denoising</div>
+                        <div class="pub-authors"><span class="me">Yuhang Li</span>, Tianyanshi Liu, Jiaxin Fan, <a href="https://sfa.shu.edu.cn/jszy/js_yjy_.htm" target="_blank" rel="noopener">Youdong Ding</a></div>
+                        <div class="pub-venue">Machine Vision and Applications, 34(1): 13, 2023</div>
+                        <div class="pub-links">
+                            <a class="chip" href="https://doi.org/10.1007/s00138-022-01365-z" target="_blank" rel="noopener">Paper</a>
+                            <button class="chip bib-btn" type="button" aria-expanded="false">BibTeX</button>
+                        </div>
+                        <div class="bibtex" hidden><button class="icon-btn copy" type="button" title="Copy BibTeX" aria-label="Copy BibTeX"><svg><use href="#i-copy"/></svg></button><pre>@article{li2023ldnet,
+    title     = {{LDNet}: Low-Light Image Enhancement with Joint Lighting and Denoising},
+    author    = {Li, Yuhang and Liu, Tianyanshi and Fan, Jiaxin and Ding, Youdong},
+    journal   = {Machine Vision and Applications},
+    volume    = {34},
+    number    = {1},
+    pages     = {13},
+    year      = {2023},
+    publisher = {Springer}
+}</pre></div>
+                    </div>
+                </li>
+                <li class="pub-c reveal" id="pub-mmm">
+                    <span class="venue-tag">MMM 2023</span>
+                    <div class="pub-body">
+                        <div class="pub-title">Low-Light Image Enhancement under Non-Uniform Dark</div>
+                        <div class="pub-authors"><span class="me">Yuhang Li</span>, Feifan Cai, Yifei Tu, <a href="https://sfa.shu.edu.cn/jszy/js_yjy_.htm" target="_blank" rel="noopener">Youdong Ding</a></div>
+                        <div class="pub-venue">International Conference on Multimedia Modeling (MMM), pp. 190–201, 2023</div>
+                        <div class="pub-links">
+                            <a class="chip" href="https://doi.org/10.1007/978-3-031-27818-1_16" target="_blank" rel="noopener">Paper</a>
+                            <button class="chip bib-btn" type="button" aria-expanded="false">BibTeX</button>
+                        </div>
+                        <div class="bibtex" hidden><button class="icon-btn copy" type="button" title="Copy BibTeX" aria-label="Copy BibTeX"><svg><use href="#i-copy"/></svg></button><pre>@inproceedings{li2023lowlight,
+    title     = {Low-Light Image Enhancement Under Non-uniform Dark},
+    author    = {Li, Yuhang and Cai, Feifan and Tu, Yifei and Ding, Youdong},
+    booktitle = {International Conference on Multimedia Modeling (MMM)},
+    pages     = {190--201},
+    year      = {2023},
+    publisher = {Springer}
+}</pre></div>
+                    </div>
+                </li>
+                <li class="pub-c reveal">
+                    <span class="venue-tag">Electronics 2024</span>
+                    <div class="pub-body">
+                        <div class="pub-title">Parallel Spatio-Temporal Attention Transformer for Video Frame Interpolation</div>
+                        <div class="pub-authors">Xin Ning, Feifan Cai, <span class="me">Yuhang Li</span>, Youdong Ding</div>
+                        <div class="pub-venue">Electronics, 13(10): 1981, 2024</div>
+                        <div class="pub-links"><a class="chip" href="https://doi.org/10.3390/electronics13101981" target="_blank" rel="noopener">Paper</a></div>
+                    </div>
+                </li>
+                <li class="pub-c reveal">
+                    <span class="venue-tag">Electronics 2024</span>
+                    <div class="pub-body">
+                        <div class="pub-title">An Efficient Multi-Scale Attention Feature Fusion Network for 4K Video Frame Interpolation</div>
+                        <div class="pub-authors">Xin Ning, <span class="me">Yuhang Li</span>, Ziwei Feng, Jinhua Liu, Youdong Ding</div>
+                        <div class="pub-venue">Electronics, 13(6): 1037, 2024</div>
+                        <div class="pub-links"><a class="chip" href="https://doi.org/10.3390/electronics13061037" target="_blank" rel="noopener">Paper</a></div>
+                    </div>
+                </li>
+                <li class="pub-c reveal">
+                    <span class="venue-tag">Neurocomputing 2023</span>
+                    <div class="pub-body">
+                        <div class="pub-title">SC<sup>2</sup>-Net: Self-Supervised Learning for Multi-View Complementarity Representation and Consistency Fusion Network</div>
+                        <div class="pub-authors">Liting Huang, Xiangyang Fan, Tianlin Xia, <span class="me">Yuhang Li</span>, Youdong Ding</div>
+                        <div class="pub-venue">Neurocomputing, 556: 126695, 2023</div>
+                        <div class="pub-links"><a class="chip" href="https://doi.org/10.1016/j.neucom.2023.126695" target="_blank" rel="noopener">Paper</a></div>
+                    </div>
+                </li>
+                <li class="pub-c reveal">
+                    <span class="venue-tag">SIVP 2023</span>
+                    <div class="pub-body">
+                        <div class="pub-title">Multi-Orientation Depthwise Extraction for Stereo Image Super-Resolution</div>
+                        <div class="pub-authors">Xiangyang Fan, Renjia Ye, Feifan Cai, Jinhua Liu, <span class="me">Yuhang Li</span>, Liting Huang, Youdong Ding</div>
+                        <div class="pub-venue">Signal, Image and Video Processing, 17(8): 4087–4095, 2023</div>
+                        <div class="pub-links"><a class="chip" href="https://doi.org/10.1007/s11760-023-02640-w" target="_blank" rel="noopener">Paper</a></div>
+                    </div>
+                </li>
+                <li class="pub-c reveal">
+                    <span class="venue-tag">Information 2023</span>
+                    <div class="pub-body">
+                        <div class="pub-title">A Dual Stream Generative Adversarial Network with Phase Awareness for Speech Enhancement</div>
+                        <div class="pub-authors">Xintao Liang, <span class="me">Yuhang Li</span>, Xiaomin Li, Yue Zhang, Youdong Ding</div>
+                        <div class="pub-venue">Information, 14(4): 221, 2023</div>
+                        <div class="pub-links"><a class="chip" href="https://doi.org/10.3390/info14040221" target="_blank" rel="noopener">Paper</a></div>
+                    </div>
+                </li>
+            </ul>
+
+            <div class="pubs-more" id="pubs-more" hidden>
+                <h3 class="sub-title"><span class="l-en">Other Publications</span><span class="l-zh">其他论文</span></h3>
+                <ul class="pubs pubs-compact">
+                    <li class="pub-c">
+                        <span class="venue-tag">Packaging Eng. 2024</span>
+                        <div class="pub-body">
+                            <div class="pub-title" lang="zh-CN">迎接“AI+设计”：以彩色化技术研究进展为例 <span class="l-en pub-trans">(Embracing “AI + Design”: Advances in Colorization Research, in Chinese)</span></div>
+                            <div class="pub-authors"><span class="l-en">Tianlin Xia, <span class="me">Yuhang Li</span>, Liting Huang, Youdong Ding, Jiaqi Jiang, Wenxuan Huang</span><span class="l-zh" lang="zh-CN">夏天琳，<span class="me">李宇航</span>，黄丽婷，丁友东，姜佳琦，黄文宣</span></div>
+                            <div class="pub-venue"><span class="l-en">Packaging Engineering (包装工程), 45(6): 177–187, 2024</span><span class="l-zh" lang="zh-CN">包装工程，45(6): 177–187，2024</span></div>
+                            <div class="pub-links"><a class="chip" href="https://doi.org/10.19554/j.cnki.1001-3563.2024.06.019" target="_blank" rel="noopener">Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub-c">
+                        <span class="venue-tag">ITAIC 2023</span>
+                        <div class="pub-body">
+                            <div class="pub-title">Shuttling Through Films: A Recoloring Method Based on Chinese Film Aesthetics</div>
+                            <div class="pub-authors">Tianlin Xia, <span class="me">Yuhang Li</span>, Liting Huang, Youdong Ding</div>
+                            <div class="pub-venue">IEEE 11th Joint International Information Technology and Artificial Intelligence Conference (ITAIC), 2023</div>
+                            <div class="pub-links"><a class="chip" href="https://doi.org/10.1109/ITAIC58329.2023.10408853" target="_blank" rel="noopener">Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub-c">
+                        <span class="venue-tag">ITOEC 2023</span>
+                        <div class="pub-body">
+                            <div class="pub-title">Immersing in A Film: A Colorization Method Based on Chinese Film Aesthetics</div>
+                            <div class="pub-authors">Tianlin Xia, Liting Huang, <span class="me">Yuhang Li</span>, Youdong Ding</div>
+                            <div class="pub-venue">IEEE 7th Information Technology and Mechatronics Engineering Conference (ITOEC), 2023</div>
+                            <div class="pub-links"><a class="chip" href="https://doi.org/10.1109/ITOEC57671.2023.10291267" target="_blank" rel="noopener">Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub-c">
+                        <span class="venue-tag">CISAI 2023</span>
+                        <div class="pub-body">
+                            <div class="pub-title">Image Harmonization with Spatial Feature Interaction and Back-Projection Upsample</div>
+                            <div class="pub-authors">Tianyanshi Liu, <span class="me">Yuhang Li</span>, Youdong Ding</div>
+                            <div class="pub-venue">International Conference on Computer Information Science and Artificial Intelligence (CISAI), Proc. SPIE, 2023</div>
+                            <div class="pub-links"><a class="chip" href="https://doi.org/10.1117/12.2667660" target="_blank" rel="noopener">Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub-c">
+                        <span class="venue-tag">AINIT 2023</span>
+                        <div class="pub-body">
+                            <div class="pub-title">Multi-Scale Feature Fusion Network with Spatial-Temporal Alignment for Video Denoising</div>
+                            <div class="pub-authors">Yushan Lv, Di Wu, <span class="me">Yuhang Li</span>, Youdong Ding</div>
+                            <div class="pub-venue">International Seminar on Artificial Intelligence, Networking and Information Technology (AINIT), Proc. SPIE, 2023</div>
+                            <div class="pub-links"><a class="chip" href="https://doi.org/10.1117/12.2667325" target="_blank" rel="noopener">Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub-c">
+                        <span class="venue-tag">Preprint 2023</span>
+                        <div class="pub-body">
+                            <div class="pub-title">Deep Video Decaptioning Based on Multi-Scale Large Kernel Attention</div>
+                            <div class="pub-authors">Chao Wang, Feifan Cai, <span class="me">Yuhang Li</span>, Qingsheng Zhou, Youdong Ding</div>
+                            <div class="pub-venue">Research Square preprint, 2023</div>
+                            <div class="pub-links"><a class="chip" href="https://doi.org/10.21203/rs.3.rs-2875454/v1" target="_blank" rel="noopener">Preprint</a></div>
+                        </div>
+                    </li>
+                    <li class="pub-c">
+                        <span class="venue-tag">IMCEC 2022</span>
+                        <div class="pub-body">
+                            <div class="pub-title">Deep Video Decaptioning via Subtitle Mask Prediction and Inpainting</div>
+                            <div class="pub-authors">Yifei Tu, <span class="me">Yuhang Li</span>, Feifan Cai, Chao Wang, Bing Liang, Jiaxin Fan, Youdong Ding</div>
+                            <div class="pub-venue">IEEE 5th Advanced Information Management, Communicates, Electronic and Automation Control Conference (IMCEC), 2022</div>
+                            <div class="pub-links"><a class="chip" href="https://doi.org/10.1109/IMCEC55388.2022.10019849" target="_blank" rel="noopener">Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub-c">
+                        <span class="venue-tag">EITCE 2022</span>
+                        <div class="pub-body">
+                            <div class="pub-title">Shadow Generation for Composite Image with Multi-Level Feature Fusion</div>
+                            <div class="pub-authors">Tianyanshi Liu, <span class="me">Yuhang Li</span>, Youdong Ding</div>
+                            <div class="pub-venue">6th International Conference on Electronic Information Technology and Computer Engineering (EITCE), ACM, 2022</div>
+                            <div class="pub-links"><a class="chip" href="https://doi.org/10.1145/3573428.3573675" target="_blank" rel="noopener">Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub-c">
+                        <span class="venue-tag">ITAIC 2022</span>
+                        <div class="pub-body">
+                            <div class="pub-title">Self-Supervised Low-Light Image Enhancement Based on Retinex Model</div>
+                            <div class="pub-authors">Jiaxin Fan, <span class="me">Yuhang Li</span>, Bing Liang, Youdong Ding</div>
+                            <div class="pub-venue">IEEE 10th Joint International Information Technology and Artificial Intelligence Conference (ITAIC), 2022</div>
+                            <div class="pub-links"><a class="chip" href="https://doi.org/10.1109/ITAIC54216.2022.9836737" target="_blank" rel="noopener">Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub-c">
+                        <span class="venue-tag">ITAIC 2022</span>
+                        <div class="pub-body">
+                            <div class="pub-title">Image Animation via Joint Attention Mechanism</div>
+                            <div class="pub-authors">Bing Liang, <span class="me">Yuhang Li</span>, Yushan Lv</div>
+                            <div class="pub-venue">IEEE 10th Joint International Information Technology and Artificial Intelligence Conference (ITAIC), 2022</div>
+                            <div class="pub-links"><a class="chip" href="https://doi.org/10.1109/ITAIC54216.2022.9836842" target="_blank" rel="noopener">Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub-c">
+                        <span class="venue-tag">ICMCCE 2020</span>
+                        <div class="pub-body">
+                            <div class="pub-title">Inpainting of Vintage Films Based on Variational Auto-Encoder</div>
+                            <div class="pub-authors"><span class="me">Yuhang Li</span>, Youdong Ding, Bing Yu</div>
+                            <div class="pub-venue">5th International Conference on Mechanical, Control and Computer Engineering (ICMCCE), 2020</div>
+                            <div class="pub-links"><a class="chip" href="https://doi.org/10.1109/ICMCCE51767.2020.00137" target="_blank" rel="noopener">Paper</a></div>
+                        </div>
+                    </li>
+                    <li class="pub-c">
+                        <span class="venue-tag">ITNEC 2020</span>
+                        <div class="pub-body">
+                            <div class="pub-title">Image Style Transfer Based on Generative Adversarial Network</div>
+                            <div class="pub-authors">Chan Hu, Youdong Ding, <span class="me">Yuhang Li</span></div>
+                            <div class="pub-venue">IEEE 4th Information Technology, Networking, Electronic and Automation Control Conference (ITNEC), 2020</div>
+                            <div class="pub-links"><a class="chip" href="https://doi.org/10.1109/ITNEC48623.2020.9084750" target="_blank" rel="noopener">Paper</a></div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <button class="text-btn" type="button" data-toggle="pubs-more" aria-controls="pubs-more" aria-expanded="false"
+                    data-en-closed="Show all publications (25)" data-en-open="Show selected only" data-zh-closed="查看全部论文（25 篇）" data-zh-open="仅显示代表性论文">
+                <span class="btn-label">Show all publications (25)</span><svg><use href="#i-chevron"/></svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+        <div class="section-head">
+            <span class="section-index">04</span>
+            <h2><span class="l-en">Experience</span><span class="l-zh">工作与教育经历</span></h2>
+        </div>
+        <div class="section-body">
+            <ol class="timeline">
+                <li class="tl-item current reveal">
+                    <div class="tl-logo square"><img src="img/logos/sta.svg" alt="Shanghai Theatre Academy emblem" loading="lazy"></div>
+                    <div class="tl-body">
+                        <div class="tl-top">
+                            <h3><span class="l-en">Shanghai Theatre Academy</span><span class="l-zh">上海戏剧学院</span></h3>
+                            <span class="tl-date" data-date="2026-08/now">Aug 2026 – Present</span>
+                        </div>
+                        <div class="tl-role"><span class="l-en">Lecturer, Digital Media Art</span><span class="l-zh">讲师 · 数字媒体艺术专业专任教师</span></div>
+                        <div class="tl-note"><span class="l-en">College of Arts Technology and Management · Virtual production and dynamic 3D imaging</span><span class="l-zh">艺术科技与管理学院 · 虚拟制片与动态三维影像研究</span></div>
+                    </div>
+                </li>
+                <li class="tl-item reveal">
+                    <div class="tl-logo"><img src="img/logos/uwa.svg" alt="The University of Western Australia crest" loading="lazy"></div>
+                    <div class="tl-body">
+                        <div class="tl-top">
+                            <h3><span class="l-en">The University of Western Australia</span><span class="l-zh">澳大利亚西澳大学</span></h3>
+                            <span class="tl-date" data-date="2025-07/2026-03">Jul 2025 – Mar 2026</span>
+                        </div>
+                        <div class="tl-role"><span class="l-en">Research Assistant</span><span class="l-zh">研究助理</span></div>
+                        <div class="tl-note"><span class="l-en">Department of Computer Science and Software Engineering · with <a href="http://xuequanlu.com/" target="_blank" rel="noopener">Dr. Xuequan Lu</a> · 3D vision and geometric learning</span><span class="l-zh">计算机科学与软件工程系 · 合作导师 <a href="http://xuequanlu.com/" target="_blank" rel="noopener">Xuequan Lu 博士</a> · 三维视觉与几何学习</span></div>
+                    </div>
+                </li>
+                <li class="tl-item reveal">
+                    <div class="tl-logo"><img src="img/logos/bu.png" alt="Bournemouth University crest" loading="lazy"></div>
+                    <div class="tl-body">
+                        <div class="tl-top">
+                            <h3><span class="l-en">NCCA, Bournemouth University</span><span class="l-zh">英国伯恩茅斯大学 国家计算机动画中心</span></h3>
+                            <span class="tl-date" data-date="2023-09/2024-09">Sep 2023 – Sep 2024</span>
+                        </div>
+                        <div class="tl-role"><span class="l-en">Visiting Ph.D. Student (CSC Joint Ph.D. Program)</span><span class="l-zh">联合培养博士（国家公派）</span></div>
+                        <div class="tl-note"><span class="l-en">Computer Animation · with <a href="https://staffprofiles.bournemouth.ac.uk/display/xyang" target="_blank" rel="noopener">Prof. Xiaosong Yang</a></span><span class="l-zh">计算机动画 · 合作导师 <a href="https://staffprofiles.bournemouth.ac.uk/display/xyang" target="_blank" rel="noopener">Xiaosong Yang 教授</a></span></div>
+                    </div>
+                </li>
+                <li class="tl-item reveal">
+                    <div class="tl-logo"><img src="img/logos/shu.png" alt="Shanghai University emblem" loading="lazy"></div>
+                    <div class="tl-body">
+                        <div class="tl-top">
+                            <h3><span class="l-en">Shanghai University</span><span class="l-zh">上海大学</span></h3>
+                            <span class="tl-date" data-date="2019-09/2025-06">Sep 2019 – Jun 2025</span>
+                        </div>
+                        <div class="tl-role"><span class="l-en">Ph.D. in Digital Media Creative Engineering (direct M.Sc.–Ph.D. track)</span><span class="l-zh">数字媒体创意工程 · 工学博士（硕博连读）</span></div>
+                        <div class="tl-note"><span class="l-en">Shanghai Film Academy · Advisor: <a href="https://sfa.shu.edu.cn/jszy/js_yjy_.htm" target="_blank" rel="noopener">Prof. Youdong Ding</a> · Dissertation: <em>Illumination Enhancement and Harmonization Algorithms for Image and Video Processing</em></span><span class="l-zh">上海电影学院 · 导师 <a href="https://sfa.shu.edu.cn/jszy/js_yjy_.htm" target="_blank" rel="noopener">丁友东教授</a> · 博士论文《面向图像视频处理的光照增强与协调算法研究》</span></div>
+                    </div>
+                </li>
+                <li class="tl-item reveal">
+                    <div class="tl-logo"><img src="img/logos/zzu.png" alt="Zhengzhou University emblem" loading="lazy"></div>
+                    <div class="tl-body">
+                        <div class="tl-top">
+                            <h3><span class="l-en">Zhengzhou University</span><span class="l-zh">郑州大学</span></h3>
+                            <span class="tl-date" data-date="2015-09/2019-06">Sep 2015 – Jun 2019</span>
+                        </div>
+                        <div class="tl-role"><span class="l-en">B.E. in Computer Science and Technology</span><span class="l-zh">计算机科学与技术 · 工学学士</span></div>
+                        <div class="tl-note"><span class="l-en">School of Computer Science · Recommended for direct admission to Shanghai University</span><span class="l-zh">计算机学院 · 推荐免试至上海大学</span></div>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+        <div class="section-head">
+            <span class="section-index">05</span>
+            <h2><span class="l-en">Projects</span><span class="l-zh">项目与实践</span></h2>
+        </div>
+        <div class="section-body">
+            <ul class="projects">
+                <li class="project reveal">
+                    <div class="project-top">
+                        <h3><span class="l-en">Video Lighting Harmonization for Virtual Production</span><span class="l-zh">虚拟拍摄中的视频光照协调</span></h3>
+                        <span class="tl-date" data-date="2023-11/2024-05">Nov 2023 – May 2024</span>
+                    </div>
+                    <div class="project-org"><span class="l-en">Mo-Says, U.K. · Algorithm Engineer</span><span class="l-zh">Mo-Says（英国）· 视频光照协调算法工程师</span></div>
+                    <p><span class="l-en">Applied image and video harmonization to fix lighting and texture mismatches between real foreground subjects and LED-wall backgrounds.</span><span class="l-zh">利用图像与视频协调技术，解决虚拟拍摄中前景实物与 LED 屏幕背景之间光照、纹理不一致的问题。</span></p>
+                </li>
+                <li class="project reveal">
+                    <div class="project-top">
+                        <h3><span class="l-en">3D Digital Assets from Film and TV Scenes</span><span class="l-zh">影视场景的三维数字资产化</span></h3>
+                        <span class="tl-date" data-date="2023-03/2023-06">Mar 2023 – Jun 2023</span>
+                    </div>
+                    <div class="project-org"><span class="l-en">Shanghai Film Academy × iQIYI Joint Lab for Intelligent Production · Video Algorithm Engineer</span><span class="l-zh">上海电影学院 × 爱奇艺“智能制作联合实验室” · 视频处理算法工程师</span></div>
+                    <p><span class="l-en">Turned scenes from drama series such as <em>Mysterious Lotus Casebook</em> and <em>A Journey to Love</em> into interactive 3D digital assets, covering semantic segmentation, real-scene scanning and 3D scene completion.</span><span class="l-zh">将《莲花楼》《一念关山》等影视 IP 场景转化为可交互的三维数字资产，涉及语义分割、实景扫描与三维场景补全。</span></p>
+                </li>
+                <li class="project reveal">
+                    <div class="project-top">
+                        <h3><span class="l-en">8K Video Super-Resolution Dataset</span><span class="l-zh">8K 视频超分辨率数据集</span></h3>
+                        <span class="tl-date" data-date="2021-03/2021-06">Mar 2021 – Jun 2021</span>
+                    </div>
+                    <div class="project-org"><span class="l-en">Shanghai Film Academy × Tencent YouTu Joint Lab for Intelligent Imaging · Dataset Engineer</span><span class="l-zh">上海电影学院 × 腾讯优图“智能影像技术联合实验室” · 数据集构建工程师</span></div>
+                    <p><span class="l-en">Led the construction of an 8K, 120 fps video super-resolution dataset with more than 100,000 annotated frames.</span><span class="l-zh">牵头构建 8K 120fps 视频超分辨率数据集，标注 10 万余帧。</span></p>
+                </li>
+                <li class="project reveal">
+                    <div class="project-top">
+                        <h3><span class="l-en">Intelligent Folk Dance: A Digital Platform for Folk Dance</span><span class="l-zh">“智能民间舞”：民间舞蹈数字化推广平台</span></h3>
+                        <span class="tl-date" data-date="2019-12/2021-11">Dec 2019 – Nov 2021</span>
+                    </div>
+                    <div class="project-org"><span class="l-en">China National Arts Fund · Software Engineer</span><span class="l-zh">国家艺术基金项目 · 软件开发工程师</span></div>
+                    <p><span class="l-en">Built dance motion capture and pose recognition and scoring for a mobile folk-dance training app, which was launched publicly and featured by Shanghai Observer.</span><span class="l-zh">负责舞蹈动作采集与姿态识别评分，成果上线移动端并获上观新闻报道。</span></p>
+                </li>
+            </ul>
+
+            <h3 class="sub-title"><span class="l-en">Patent</span><span class="l-zh">授权专利</span></h3>
+            <div class="patent reveal">
+                <div class="patent-title"><span class="l-en">A 4D Reconstruction Device Based on Multiple Panoramic Cameras</span><span class="l-zh" lang="zh-CN">基于多个全景相机的四维重建装置</span></div>
+                <div class="pub-authors"><span class="l-en">Xiancong Huang, Xiaoda Chen, Wenzhe Zhao, <span class="me">Yuhang Li</span>, Pengchao Wang</span><span class="l-zh" lang="zh-CN">黄贤聪，陈晓达，赵文哲，<span class="me">李宇航</span>，王鹏超</span></div>
+                <div class="pub-venue"><span class="l-en">China Utility Model Patent ZL 2020 2 2460277.6 · Granted Apr 2021</span><span class="l-zh">中国实用新型专利 ZL 2020 2 2460277.6 · 2021 年 4 月授权</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Honors -->
+    <section id="honors" class="section">
+        <div class="section-head">
+            <span class="section-index">06</span>
+            <h2><span class="l-en">Honors &amp; Awards</span><span class="l-zh">荣誉奖项</span></h2>
+        </div>
+        <div class="section-body">
+            <ul class="rows reveal">
+                <li><span class="row-main"><span class="l-en">Outstanding Graduate of Shanghai</span><span class="l-zh">上海市普通高等学校优秀毕业生</span></span><span class="row-date">2025</span></li>
+                <li><span class="row-main"><span class="l-en"><strong>National Scholarship</strong> for Doctoral Students</span><span class="l-zh"><strong>博士研究生国家奖学金</strong></span></span><span class="row-date">2023</span></li>
+                <li><span class="row-main"><span class="l-en">China Scholarship Council (CSC) Joint Ph.D. Scholarship</span><span class="l-zh">国家留学基金委（CSC）联合培养博士研究生资助</span></span><span class="row-date">2023</span></li>
+                <li><span class="row-main"><span class="l-en">Nomination for “Person of the Year”, Shanghai University</span><span class="l-zh">上海大学“年度人物”提名</span></span><span class="row-date">2023</span></li>
+                <li><span class="row-main"><span class="l-en">Top Ten Outstanding Graduate Party Members, Shanghai University</span><span class="l-zh">上海大学研究生十佳党员标兵</span></span><span class="row-date" data-date="2019/2025">2019 – 2025</span></li>
+                <li><span class="row-main"><span class="l-en">Outstanding Graduate Party Affairs Worker, Shanghai University</span><span class="l-zh">上海大学优秀研究生党务工作者</span></span><span class="row-date" data-date="2019/2025">2019 – 2025</span></li>
+                <li><span class="row-main"><span class="l-en">First-Class Academic Scholarship, Shanghai University</span><span class="l-zh">上海大学一等学业奖学金</span></span><span class="row-date" data-date="2020/2023">2020 – 2023</span></li>
+                <li><span class="row-main"><span class="l-en">Merit Student, Shanghai University</span><span class="l-zh">上海大学三好学生</span></span><span class="row-date" data-date="2020/2023">2020 – 2023</span></li>
+                <li><span class="row-main"><span class="l-en">Second Prize, “Huawei Cup” 17th China Post-Graduate Mathematical Contest in Modeling</span><span class="l-zh">“华为杯”第十七届中国研究生数学建模竞赛二等奖</span></span><span class="row-date">2020</span></li>
+                <li><span class="row-main"><span class="l-en">National Third Prize &amp; Provincial First Prize, 10th China Collegiate Computing Competition</span><span class="l-zh">第十届中国大学生计算机设计大赛国赛三等奖、省赛一等奖</span></span><span class="row-date">2017</span></li>
+                <li><span class="row-main"><span class="l-en">First-Class Academic Scholarship, Zhengzhou University</span><span class="l-zh">郑州大学一等学业奖学金</span></span><span class="row-date"><span class="l-en">2017 &amp; 2019</span><span class="l-zh">2017、2019</span></span></li>
+                <li><span class="row-main"><span class="l-en">Merit Student, Zhengzhou University</span><span class="l-zh">郑州大学三好学生</span></span><span class="row-date" data-date="2016/2019">2016 – 2019</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Service -->
+    <section id="service" class="section">
+        <div class="section-head">
+            <span class="section-index">07</span>
+            <h2><span class="l-en">Service</span><span class="l-zh">学术服务</span></h2>
+            <p class="section-note"><span class="l-en">Reviewing &amp; conferences<br>Teaching &amp; volunteering</span><span class="l-zh">审稿、参会、教学与志愿服务</span></p>
+        </div>
+        <div class="section-body">
+            <div class="service-grid">
+                <div class="service-block reveal">
+                    <h3 class="sub-title"><span class="l-en">Reviewer</span><span class="l-zh">审稿人</span></h3>
+                    <p class="kicker"><span class="l-en">Conferences</span><span class="l-zh">国际会议</span></p>
+                    <ul class="pill-list">
+                        <li>CVPR</li><li>NeurIPS</li><li>ECCV</li><li>ACM MM</li><li>MMM</li>
+                    </ul>
+                    <p class="kicker"><span class="l-en">Journals</span><span class="l-zh">学术期刊</span></p>
+                    <ul class="pill-list">
+                        <li>Neurocomputing</li><li>The Visual Computer</li>
+                    </ul>
+                </div>
+                <div class="service-block reveal">
+                    <h3 class="sub-title"><span class="l-en">Conferences Attended</span><span class="l-zh">参会交流</span></h3>
+                    <ul class="rows compact">
+                        <li><span class="row-main">CVPR 2026 <span class="row-place"><span class="l-en">Denver, USA</span><span class="l-zh">美国丹佛</span></span></span><span class="row-date">2026</span></li>
+                        <li><span class="row-main">ACM MM 2024 <span class="row-place"><span class="l-en">Melbourne, Australia</span><span class="l-zh">澳大利亚墨尔本</span></span></span><span class="row-date">2024</span></li>
+                        <li><span class="row-main">ECCV 2024 <span class="row-place"><span class="l-en">Milan, Italy</span><span class="l-zh">意大利米兰</span></span></span><span class="row-date">2024</span></li>
+                        <li><span class="row-main">AAAI 2024 <span class="row-place"><span class="l-en">Vancouver, Canada</span><span class="l-zh">加拿大温哥华</span></span></span><span class="row-date">2024</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 class="sub-title"><span class="l-en">Teaching</span><span class="l-zh">教学</span></h3>
+            <ul class="rows reveal">
+                <li><span class="row-main"><span class="l-en">Lecturer, Digital Media Art, Shanghai Theatre Academy</span><span class="l-zh">上海戏剧学院 数字媒体艺术专业 专任教师</span></span><span class="row-date" data-date="2026/now">2026 – Present</span></li>
+                <li><span class="row-main"><span class="l-en">Teaching Assistant, <em>Computer Graphics</em>, Shanghai University</span><span class="l-zh">上海大学《计算机图形学》课程助教</span></span><span class="row-date" data-date="2020/2023">2020 – 2023</span></li>
+                <li><span class="row-main"><span class="l-en">Teaching Assistant, <em>Academic Paper Writing</em>, Shanghai University</span><span class="l-zh">上海大学《学术论文写作》课程助教</span></span><span class="row-date">2022</span></li>
+                <li><span class="row-main"><span class="l-en">Teaching Assistant, <em>Introduction to Film Technology</em>, Shanghai University</span><span class="l-zh">上海大学《电影技术导论》课程助教</span></span><span class="row-date">2022</span></li>
+            </ul>
+
+            <h3 class="sub-title"><span class="l-en">Volunteering</span><span class="l-zh">志愿服务</span></h3>
+            <ul class="rows reveal">
+                <li><span class="row-main"><span class="l-en">The 6th International Summit Forum for Motion Picture Special Effects</span><span class="l-zh">第六届国际电影特效高峰论坛</span></span><span class="row-date" data-date="2022-11">Nov 2022</span></li>
+                <li><span class="row-main"><span class="l-en">Cultivation of Chinese Film Special Effects Artists</span><span class="l-zh">中国电影特效人才培养项目</span></span><span class="row-date" data-date="2022-11">Nov 2022</span></li>
+                <li><span class="row-main"><span class="l-en">The 27th Shanghai TV Festival</span><span class="l-zh">第二十七届上海电视节</span></span><span class="row-date" data-date="2021-12">Dec 2021</span></li>
+                <li><span class="row-main"><span class="l-en">The 5th International Summit Forum for Motion Picture Special Effects</span><span class="l-zh">第五届国际电影特效高峰论坛</span></span><span class="row-date" data-date="2021-10">Oct 2021</span></li>
+                <li><span class="row-main"><span class="l-en">The 22nd China International Industry Fair</span><span class="l-zh">第二十二届中国国际工业博览会</span></span><span class="row-date" data-date="2021-06">Jun 2021</span></li>
+                <li><span class="row-main"><span class="l-en">The 4th International Summit Forum for Motion Picture Special Effects</span><span class="l-zh">第四届国际电影特效高峰论坛</span></span><span class="row-date" data-date="2019-12">Dec 2019</span></li>
+            </ul>
+        </div>
+    </section>
+
+</main>
+
+<!-- ================= Footer ================= -->
+<footer class="site-footer">
+    <div class="footer-inner">
+        <img class="footer-astro" src="img/astronaut.png" alt="" width="870" height="880" loading="lazy">
+        <div class="footer-text">
+            <p>© <span id="year">2026</span> <span class="l-en">Yuhang Li</span><span class="l-zh">李宇航</span> · <span class="l-en">Last updated</span><span class="l-zh">最后更新</span> <span data-date="2026-12">Dec 2026</span></p>
+            <p class="footer-links">
+                <a href="mailto:liyuhang@sta.edu.cn">Email</a>
+                <a href="https://scholar.google.com/citations?user=zb8bH8gAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+                <a href="https://github.com/YuhangLi-li" target="_blank" rel="noopener">GitHub</a>
+            </p>
+        </div>
+    </div>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="Back to top" title="Back to top"><svg><use href="#i-rocket"/></svg></button>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lb-close icon-btn" type="button" aria-label="Close"><svg><use href="#i-close"/></svg></button>
+    <button class="lb-prev" type="button" aria-label="Previous image">‹</button>
+    <figure><img alt=""><figcaption class="lb-caption"></figcaption></figure>
+    <button class="lb-next" type="button" aria-label="Next image">›</button>
 </div>
 
-<!-- Include JavaScript resources -->
-<script src="js/jquery.1.8.3.min.js"></script>
-<script src="js/wow.min.js"></script>
-<script src="js/featherlight.min.js"></script>
-<script src="js/featherlight.gallery.min.js"></script>
-<script src="js/jquery.enllax.min.js"></script>
-<script src="js/jquery.scrollUp.min.js"></script>
-<script src="js/jquery.easing.min.js"></script>
-<script src="js/jquery.stickyNavbar.min.js"></script>
-<script src="js/jquery.waypoints.min.js"></script>
-<script src="js/images-loaded.min.js"></script>
-<script src="js/lightbox.min.js"></script>
-<script src="js/site.js"></script>
-
-
+<script src="js/main.js"></script>
 </body>
 </html>
